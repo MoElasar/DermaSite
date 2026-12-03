@@ -1,0 +1,65 @@
+{
+  "slug": "kysense-define",
+  "brand": "kysense",
+  "order": 2,
+  "name": "Kysense Define",
+  "kind": "HA filler for deep lines",
+  "category": "HA fillers",
+  "short": "Define",
+  "tag": "Deep lines",
+  "h1": "Kysense Define HA filler",
+  "summary": "Deeper lines, deep skin depressions and lip augmentation.",
+  "lead": "A CE-marked hyaluronic acid filler that clinics use for the deeper treatment of lines and wrinkles, deep skin depressions, the deep dermis and lip augmentation.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Deep lines and lips"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Mark",
+      "CE, by BSI (2797)"
+    ]
+  ],
+  "hero": {
+    "image": "kysense-define.webp",
+    "alt": "Kysense Define filler box, mid blue",
+    "mode": "photo43",
+    "bg": "#e6e6e7"
+  },
+  "science": "kysense",
+  "specs": [
+    [
+      "Indication",
+      "Deeper lines and wrinkles"
+    ],
+    [
+      "Areas",
+      "Deep dermis, skin depressions, lips"
+    ],
+    [
+      "Material",
+      "Crosslinked hyaluronic acid"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Certification",
+      "CE marked by BSI (2797)"
+    ],
+    [
+      "Maker",
+      "Circa Skin Ltd"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "kysense"
+}

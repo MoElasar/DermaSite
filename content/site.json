@@ -1,0 +1,123 @@
+{
+  "name": "Derma City",
+  "url": "https://dermacity.net",
+  "tagline": "Aesthetic medical products for Saudi clinics since 2021.",
+  "email": "info@dermacity.net",
+  "phone": "+966 11 247 5170",
+  "phoneHref": "+966112475170",
+  "address": "King Abdulaziz Road, Al Rabie, Riyadh",
+  "mapQuery": "King Abdulaziz Road Al Rabie Riyadh",
+  "hours": "Sunday to Thursday, 9:00 to 17:00",
+  "social": {
+    "instagram": "https://instagram.com/dermacity_ksa",
+    "x": "https://x.com/Dermacity_Ksa"
+  },
+  "vision": "Deliver leading aesthetic products that enhance patients’ well-being, in collaboration with the medical community.",
+  "mission": "To deliver innovative products, driven by our exceptional people, to empower our esteemed healthcare partners, enhancing patients’ quality of life.",
+  "missionQuote": "At Derma City, our mission is clear: to deliver innovative products, driven by our exceptional people, to empower our esteemed healthcare partners—enhancing patients’ quality of life. This commitment defines who we are and guides everything we do.",
+  "ambition": "To become the leading aesthetic medical distributor in the region.",
+  "whoWeAre": "We are more than a company. We are a vision-driven movement shaping the future of aesthetic medicine in Saudi Arabia.",
+  "whatWeDo": "We are the house of unique, high-quality and innovative aesthetic brands.",
+  "ceo": "Ahmad Badran",
+  "founder": "Ahmad Badran",
+  "founded": 2021,
+  "clients": [
+    "Dr. Sulaiman Al Habib",
+    "Mouwasat Hospital",
+    "International Medical Center",
+    "Specialized Medical Center",
+    "Almana",
+    "Derma Clinics",
+    "Almeswak Dental Clinics",
+    "Stars Smile",
+    "Aesthetica",
+    "Kadina",
+    "Diamond Vision",
+    "Allure",
+    "Bright",
+    "Masters Clinics"
+  ],
+  "milestones": [
+    [
+      "RegenLab",
+      "Swiss PRP kits",
+      "ui:droplet"
+    ],
+    [
+      "JBP",
+      "Curacen and GHC",
+      "ui:flask-conical"
+    ],
+    [
+      "Kysense",
+      "HA fillers",
+      "ui:syringe"
+    ],
+    [
+      "Innovyal",
+      "Dermboosters",
+      "ui:sparkles"
+    ],
+    [
+      "400+ clients",
+      "Across Saudi Arabia",
+      "ui:users"
+    ],
+    [
+      "Innovyal Regenerative",
+      "Added to the range",
+      "ui:plus"
+    ]
+  ],
+  "store": {
+    "url": ""
+  },
+  "forms": {
+    "endpoint": "/api/forms"
+  },
+  "manifesto": [
+    {
+      "title": "Our patients come first",
+      "text": "While we do not directly treat patients, we recognize that our products enhance confidence, beauty, and well-being. We are committed to ensuring uncompromising safety, efficacy, and innovation in every product we develop and distribute."
+    },
+    {
+      "title": "Empowering healthcare professionals",
+      "text": "We stand alongside plastic surgeons, dermatologists, and aesthetic specialists, equipping them with cutting-edge solutions that elevate their expertise and enhance patient outcomes. More than just a supplier, we are a trusted partner in their success."
+    },
+    {
+      "title": "Uncompromising quality and innovation",
+      "text": "We collaborate with leading European manufacturers to bring groundbreaking aesthetic products to the Saudi market. Our relentless pursuit of excellence and continuous innovation ensures that we remain at the forefront of medical aesthetics."
+    },
+    {
+      "title": "Investing in our people",
+      "text": "Our team is the driving force behind Derma City’s success. We are committed to:",
+      "points": [
+        "Training, developing, and equipping our people with the tools they need to excel.",
+        "Creating an inspiring, growth-focused environment where ambition is nurtured.",
+        "Making Derma City not just a workplace, but a home—a place where our people feel valued, empowered, and excited to build their future."
+      ]
+    },
+    {
+      "title": "Integrity and ethical responsibility",
+      "text": "Trust is the foundation of our business. We operate with honesty, transparency, and an unwavering commitment to ethical standards, ensuring compliance and responsibility in all our interactions."
+    },
+    {
+      "title": "Strong partnerships, sustainable growth",
+      "text": "Our relationships—with global suppliers, healthcare providers, and industry leaders—are built on mutual respect and shared success. We focus on long-term, sustainable growth that strengthens our leadership in the aesthetic industry."
+    },
+    {
+      "title": "Commitment to shareholders: profitable and sustainable growth",
+      "short": "Commitment to shareholders",
+      "text": "We believe in building value, not just revenue. Our commitment to our shareholders is unwavering—we strive for profitability, financial strength, and sustainable expansion. We drive business performance through:",
+      "points": [
+        "Strategic investments that fuel growth and enhance market position.",
+        "A disciplined approach to cost efficiency and operational excellence.",
+        "Continuous innovation and market adaptation to maximize long-term returns."
+      ]
+    },
+    {
+      "title": "A vision for the future",
+      "text": "As we transition from a small to a medium-sized enterprise, we embrace scalability, digital transformation, and operational excellence to enhance our efficiency and customer experience. Our ambition is clear: to become the leading aesthetic medical distributor in the region."
+    }
+  ]
+}

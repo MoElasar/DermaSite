@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "regenlab",
+    "name": "RegenLab",
+    "maker": "Regen Lab SA, Switzerland",
+    "page": true,
+    "category": "PRP kits",
+    "logo": "logo-regenlab-520.png",
+    "tile": {
+      "image": "regenlab-tubes.webp",
+      "alt": "Two RegenLab blood collection tubes with blue caps, held in a gloved hand",
+      "mode": "cut",
+      "title": "RegenLab PRP kits",
+      "line": "Swiss PRP technology. A global leader, and number one in Saudi Arabia.",
+      "link": "See the PRP kits"
+    },
+    "h1": "RegenLab PRP and cell therapy kits",
+    "lead": "Swiss medical devices that prepare platelet-rich plasma from the patient’s own blood at the point of care. Derma City supplies 2 RegenLab kits to clinics in Saudi Arabia.",
+    "heroFacts": [
+      [
+        "Devices",
+        "CE Class IIb and III"
+      ],
+      [
+        "Evidence",
+        "200+ published studies"
+      ],
+      [
+        "Patients treated",
+        "2 million+"
+      ]
+    ],
+    "hero": {
+      "image": "regenlab-bct-ha-tubes.webp",
+      "alt": "Two RegenLab Cellular Matrix tubes held up in a gloved hand",
+      "mode": "cut"
+    },
+    "rangeHeading": "The 2 RegenLab kits we supply",
+    "tech": {
+      "heading": "RegenLab quality and safety.",
+      "muted": "One dedicated kit for each preparation.",
+      "lead": "RegenLab devices use a patented separating gel that parts the plasma and platelets from the blood cells, so the PRP has a standardised composition whoever prepares it.",
+      "alt": "RegenLab PRP in four steps: blood collection, centrifugation, resuspension, ready to use.",
+      "steps": [
+        [
+          "Blood collection",
+          "RegenBCT tube",
+          "ui:droplet"
+        ],
+        [
+          "Centrifugation",
+          "Gel separates cells",
+          "ui:refresh-cw"
+        ],
+        [
+          "Resuspension",
+          "Platelets in plasma",
+          "ui:test-tube-diagonal"
+        ],
+        [
+          "Ready to use",
+          "At the point of care",
+          "ui:syringe"
+        ]
+      ],
+      "facts": [
+        [
+          "Production",
+          "ISO 13485 certified"
+        ],
+        [
+          "Manufacturing",
+          "GMP"
+        ],
+        [
+          "Devices",
+          "CE Class IIb and III"
+        ],
+        [
+          "Kits",
+          "Sterile, non-pyrogenic"
+        ]
+      ]
+    },
+    "tint": "#1d5a96"
+  },
+  {
+    "slug": "kysense",
+    "name": "Kysense",
+    "maker": "Circa Skin Ltd",
+    "page": true,
+    "category": "HA fillers",
+    "logo": "logo-kysense.png",
+    "tile": {
+      "image": "kysense-molecule.webp",
+      "alt": "The Kysense molecule drawing in pale blue on deep blue",
+      "mode": "photo",
+      "title": "Kysense HA fillers",
+      "line": "Four fillers, with results up to 12 months.",
+      "link": "See the fillers"
+    },
+    "h1": "Kysense HA dermal fillers",
+    "lead": "A range of 4 CE-marked hyaluronic acid fillers for the whole face, developed by scientists with doctors who publish on HA filler technology. Supplied to clinics for trained medical professionals only.",
+    "heroFacts": [
+      [
+        "Range",
+        "4 fillers"
+      ],
+      [
+        "At 12 months",
+        "90% still improved"
+      ],
+      [
+        "Mark",
+        "CE, by BSI (2797)"
+      ]
+    ],
+    "hero": {
+      "image": "kysense-molecule.webp",
+      "alt": "The Kysense molecule drawing in pale blue on deep blue",
+      "mode": "photo43",
+      "bg": "#000f9f"
+    },
+    "rangeHeading": "The 4 Kysense fillers",
+    "rangeLead": "Each filler treats a different depth, from fine lines to lost volume.",
+    "tech": {
+      "heading": "The Kysense HA-Protect process.",
+      "muted": "Protect, preserve and project.",
+      "lead": "HA-Protect crosslinks long hyaluronic acid chains under an inert atmosphere and removes destructive oxygen species. The chains stay protected, which gives the gel its rheology.",
+      "alt": "The Kysense HA-Protect process in four steps: long HA chains are crosslinked under an inert atmosphere, oxygen species are removed, and the gel is preserved.",
+      "steps": [
+        [
+          "Long HA chains",
+          "The starting material",
+          "ui:link"
+        ],
+        [
+          "Inert atmosphere",
+          "Crosslinking",
+          "ui:wind"
+        ],
+        [
+          "Oxygen removed",
+          "Chains protected",
+          "ui:shield"
+        ],
+        [
+          "Preserved gel",
+          "Higher projection",
+          "ui:circle-check"
+        ]
+      ],
+      "facts": [
+        [
+          "Injection",
+          "Improved precision"
+        ],
+        [
+          "Migration",
+          "Less risk"
+        ],
+        [
+          "At 12 months",
+          "90% still improved"
+        ],
+        [
+          "Sold to",
+          "Trained professionals only"
+        ]
+      ]
+    },
+    "specsImage": {
+      "image": "kysense-molecule.webp",
+      "alt": "The Kysense molecule drawing in pale blue on deep blue",
+      "mode": "cover"
+    },
+    "tint": "#2b3a9a"
+  },
+  {
+    "slug": "innovyal",
+    "name": "Innovyal",
+    "maker": "Louna Aesthetics",
+    "page": true,
+    "category": "Dermboosters",
+    "logo": "logo-innovyal-520.png",
+    "tile": {
+      "image": "innovyal-portrait.webp",
+      "alt": "A woman with clear, even skin touching her face, from the Innovyal campaign",
+      "mode": "photo",
+      "pos": "50% 28%",
+      "title": "Innovyal dermboosters",
+      "line": "Swiss technology. Saudi Arabia’s market leader in hyperpigmentation treatment.",
+      "link": "See the dermboosters"
+    },
+    "h1": "Innovyal dermboosters and skin care",
+    "lead": "Injectable dermboosters and home-care skin care from Louna Aesthetics, built on hyaluronic acid. Derma City supplies 2 dermboosters and the T.X.A cream to clinics.",
+    "heroFacts": [
+      [
+        "Dermboosters",
+        "2, in 3 ml vials"
+      ],
+      [
+        "Technology",
+        "Boost and Shield"
+      ],
+      [
+        "Home care",
+        "T.X.A Intense Corrector"
+      ]
+    ],
+    "hero": {
+      "image": "innovyal-portrait.webp",
+      "alt": "A woman with clear, even skin touching her face, from the Innovyal campaign",
+      "mode": "photo",
+      "pos": "50% 25%"
+    },
+    "rangeHeading": "The 3 Innovyal products",
+    "rangeLead": "Two dermboosters for the clinic and one cream for the patient at home.",
+    "tech": {
+      "heading": "Innovyal Boost and Shield technology.",
+      "muted": "The formula stays stable.",
+      "lead": "The patented technology preserves the natural properties of hyaluronic acid and protects the active ingredients like a shield. The HA chains are kept from free radicals, for visible and lasting results.",
+      "facts": [
+        [
+          "Base",
+          "Hyaluronic acid"
+        ],
+        [
+          "Lightening Action",
+          "Tranexamic acid, niacinamide"
+        ],
+        [
+          "Regenerative Action",
+          "Polynucleotides (PDRN)"
+        ],
+        [
+          "Vials",
+          "Sterile, single use"
+        ]
+      ],
+      "alt": "Boost and Shield in four steps: hyaluronic acid, actives added, shielded from free radicals, a stable formula.",
+      "steps": [
+        [
+          "Hyaluronic acid",
+          "Natural properties kept",
+          "ui:droplet"
+        ],
+        [
+          "Actives",
+          "Added to the base",
+          "ui:plus"
+        ],
+        [
+          "Boost and Shield",
+          "Guards from free radicals",
+          "ui:shield"
+        ],
+        [
+          "Stable formula",
+          "Sterile 3 ml vials",
+          "ui:circle-check"
+        ]
+      ]
+    },
+    "tint": "#009ca8"
+  },
+  {
+    "slug": "louna-fillers",
+    "name": "LOUNA Fillers",
+    "page": false,
+    "category": "HA fillers",
+    "tile": {
+      "mode": "word",
+      "title": "LOUNA Fillers",
+      "line": "Swiss technology. The leading boosting volumizer in the Saudi market.",
+      "link": "Ask for details"
+    }
+  },
+  {
+    "slug": "jbp",
+    "name": "JBP",
+    "maker": "Japan Bio Products Co., Ltd.",
+    "page": true,
+    "category": "Skin care",
+    "logo": "logo-jbp-520.png",
+    "tile": {
+      "image": "jbp-ghc-set.webp",
+      "alt": "A pink GHC case of placenta extract vials, two vials in front",
+      "mode": "cut",
+      "title": "JBP Curacen and GHC",
+      "line": "Skin care made from Japanese placenta extract.",
+      "link": "See the JBP products"
+    },
+    "h1": "JBP placenta extract skin care",
+    "lead": "Topical preparations made from human placental extract by Japan Bio Products, a specialist in placental preparations. Derma City supplies 2 JBP lines to clinics: Curacen Essence and GHC.",
+    "heroFacts": [
+      [
+        "Maker",
+        "Japan Bio Products Co."
+      ],
+      [
+        "Curacen box",
+        "20 vials of 2 ml"
+      ],
+      [
+        "Use",
+        "Topical only"
+      ]
+    ],
+    "hero": {
+      "image": "jbp-ampoules.webp",
+      "alt": "A burgundy case of amber JBP placenta extract vials",
+      "mode": "cut"
+    },
+    "rangeHeading": "The 2 JBP lines we supply",
+    "tech": {
+      "heading": "Why JBP works with placenta extract.",
+      "muted": "It carries cell growth factor.",
+      "lead": "The placenta synthesises cell growth factor, the substance that controls how cells grow and replicate. JBP keeps the active substances in their natural structure under GMP production.",
+      "facts": [
+        [
+          "Production",
+          "GMP standard"
+        ],
+        [
+          "Curacen peptides",
+          "5,000 daltons"
+        ],
+        [
+          "Raw materials",
+          "Strictly selected"
+        ],
+        [
+          "Application",
+          "Topical"
+        ]
+      ],
+      "alt": "JBP placenta extract in four steps: selected human placenta, hydrolysed under GMP, low-molecular-weight peptides, applied to the skin.",
+      "steps": [
+        [
+          "Human placenta",
+          "Strictly selected",
+          "ui:shield-check"
+        ],
+        [
+          "Hydrolysate",
+          "GMP production",
+          "ui:flask-conical"
+        ],
+        [
+          "Small peptides",
+          "Kept in natural structure",
+          "ui:atom"
+        ],
+        [
+          "Topical use",
+          "Vials, mask, serum",
+          "ui:hand"
+        ]
+      ]
+    },
+    "tint": "#f07818"
+  },
+  {
+    "slug": "dysport",
+    "name": "Dysport",
+    "page": false,
+    "category": "Botulinum toxin",
+    "tile": {
+      "mode": "word",
+      "title": "Dysport botulinum toxin type A",
+      "line": "Made in the UK. Fast acting and long lasting.",
+      "link": "Ask for details"
+    }
+  },
+  {
+    "slug": "cimel",
+    "name": "Cimel",
+    "page": false,
+    "category": "Chemical peels",
+    "logo": "logo-cimel.png",
+    "tile": {
+      "image": "logo-cimel.png",
+      "alt": "Cimel",
+      "mode": "logo",
+      "title": "Cimel chemical peels",
+      "line": "A peel used by medical professionals worldwide.",
+      "link": "Ask for prices"
+    }
+  },
+  {
+    "slug": "meditopic",
+    "name": "Meditopic",
+    "page": false,
+    "category": "Skin care",
+    "logo": "logo-meditopic-520.png",
+    "tile": {
+      "image": "logo-meditopic.png",
+      "alt": "Meditopic",
+      "mode": "logo",
+      "logoW": 260,
+      "title": "Meditopic marine skin care",
+      "line": "Skin care built on marine biotechnology.",
+      "link": "Ask for prices"
+    }
+  }
+]

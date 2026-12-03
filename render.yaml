@@ -1,0 +1,21 @@
+# Render Blueprint: one web service that builds the site and serves it. The forms are saved to Turso.
+# In Render: New > Blueprint, then pick this repository. Render asks for the two Turso values the first time.
+services:
+  - type: web
+    name: dermacity-website
+    runtime: node
+    region: frankfurt                 # the closest Render region to Riyadh; it cannot be changed after creation
+    buildCommand: node build.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit         # every push to the main branch goes live
+    envVars:
+      - key: TURSO_DATABASE_URL       # libsql://<database>-<organisation>.turso.io
+        sync: false
+      - key: TURSO_AUTH_TOKEN         # a database token from Turso
+        sync: false
+      - key: INBOX_PASSWORD           # Render makes a long random one; read it in the dashboard under Environment
+        generateValue: true
+    # Once the site has been reviewed on its onrender.com address, add the domain here (or in the dashboard):
+    # domains:
+    #   - dermacity.net

@@ -1,0 +1,3 @@
+# the same line endings on every computer (Render builds on Linux); the Windows launcher keeps Windows endings
+* text=auto eol=lf
+*.bat text eol=crlf

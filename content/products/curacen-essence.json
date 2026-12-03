@@ -1,0 +1,112 @@
+{
+  "slug": "curacen-essence",
+  "brand": "jbp",
+  "order": 1,
+  "name": "Curacen Essence",
+  "kind": "Topical placenta extract",
+  "category": "Skin care",
+  "h1": "Curacen Essence placenta extract",
+  "summary": "Human placenta hydrolysate for the face, neck and scalp.",
+  "lead": "A topical preparation of human placenta hydrolysate from Japan Bio Products, supplied to clinics for the face, neck and scalp in boxes of 20 sterile vials.",
+  "heroFacts": [
+    [
+      "Box",
+      "20 vials of 2 ml"
+    ],
+    [
+      "Peptides",
+      "5,000 daltons"
+    ],
+    [
+      "Use",
+      "Topical only"
+    ]
+  ],
+  "hero": {
+    "image": "jbp-curacen.webp",
+    "alt": "An amber bottle of Curacen Essence placenta extract",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "Why Curacen uses placenta extract.",
+    "muted": "It carries cell growth factor.",
+    "lead": "The placenta synthesises cell growth factor, the substance that controls how cells grow and replicate. Curacen Essence carries low-molecular-weight peptides, with the active substances kept in their natural structure.",
+    "facts": [
+      [
+        "Peptide size",
+        "5,000 daltons"
+      ],
+      [
+        "Production",
+        "GMP standard"
+      ],
+      [
+        "Maker",
+        "Japan Bio Products Co."
+      ],
+      [
+        "Areas",
+        "Face, neck and scalp"
+      ]
+    ],
+    "alt": "Curacen Essence in four steps: selected human placenta, hydrolysed under GMP, peptides of 5,000 daltons, applied to the skin.",
+    "steps": [
+      [
+        "Human placenta",
+        "Strictly selected",
+        "ui:shield-check"
+      ],
+      [
+        "Hydrolysate",
+        "GMP production",
+        "ui:flask-conical"
+      ],
+      [
+        "Small peptides",
+        "5,000 daltons",
+        "ui:atom"
+      ],
+      [
+        "Topical use",
+        "Face, neck, scalp",
+        "ui:hand"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Base",
+      "Human placental extract"
+    ],
+    [
+      "Presentation",
+      "2 ml vial"
+    ],
+    [
+      "Box",
+      "20 sterile vials"
+    ],
+    [
+      "Application",
+      "Topical only"
+    ],
+    [
+      "Used for",
+      "Anti-ageing, whitening, wrinkles"
+    ],
+    [
+      "Areas",
+      "Face, neck and scalp"
+    ],
+    [
+      "Maker",
+      "Japan Bio Products Co., Ltd."
+    ]
+  ],
+  "specsImage": {
+    "image": "jbp-ampoules.webp",
+    "alt": "A burgundy case of amber JBP placenta extract vials",
+    "mode": "contain",
+    "bg": "#ffffff"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "innovyal-lightening-action",
+  "brand": "innovyal",
+  "order": 1,
+  "name": "Innovyal Lightening Action",
+  "kind": "Dermbooster for pigmentation",
+  "category": "Dermboosters",
+  "short": "Lightening Action",
+  "tag": "Pigmentation",
+  "h1": "Innovyal Lightening Action dermbooster",
+  "summary": "Hyaluronic acid with tranexamic acid and niacinamide.",
+  "lead": "An injectable dermbooster for clinics: hyaluronic acid with tranexamic acid and niacinamide, designed to lighten skin, reduce pigmentation and improve hydration.",
+  "heroFacts": [
+    [
+      "Box",
+      "3 sterile vials of 3 ml"
+    ],
+    [
+      "Tranexamic acid",
+      "30 mg a vial"
+    ],
+    [
+      "Use",
+      "Single use"
+    ]
+  ],
+  "hero": {
+    "image": "innovyal-lightening-vials.webp",
+    "alt": "Three vials of Innovyal Lightening Action dermbooster",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "How Boost and Shield protects Lightening Action.",
+    "muted": "The formula stays stable.",
+    "lead": "The patented Boost and Shield technology from Louna Aesthetics preserves the natural properties of hyaluronic acid and shields the active ingredients from free radicals. Innovyal designs it for visible results from the first session.",
+    "facts": [
+      [
+        "Hyaluronic acid",
+        "30 mg a vial"
+      ],
+      [
+        "Tranexamic acid",
+        "30 mg a vial"
+      ],
+      [
+        "Niacinamide, vitamin B3",
+        "45 mg a vial"
+      ],
+      [
+        "Vials",
+        "Sterile, single use"
+      ]
+    ],
+    "alt": "Boost and Shield in four steps: hyaluronic acid, tranexamic acid and niacinamide added, shielded from free radicals, a stable formula in a sterile vial.",
+    "steps": [
+      [
+        "Hyaluronic acid",
+        "Natural properties kept",
+        "ui:droplet"
+      ],
+      [
+        "Tranexamic acid",
+        "Added to the base",
+        "ui:plus"
+      ],
+      [
+        "Boost and Shield",
+        "Guards from free radicals",
+        "ui:shield"
+      ],
+      [
+        "Stable formula",
+        "3 ml sterile vial",
+        "ui:circle-check"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Actives",
+      "HA, tranexamic acid, niacinamide"
+    ],
+    [
+      "Per vial",
+      "HA 30 mg, TXA 30 mg, B3 45 mg"
+    ],
+    [
+      "Volume",
+      "3 ml, 0.10 fl. oz."
+    ],
+    [
+      "Box",
+      "3 sterile vials"
+    ],
+    [
+      "Use",
+      "Single use, by a practitioner"
+    ],
+    [
+      "Designed for",
+      "Pigmentation, tone, hydration"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ]
+  ],
+  "specsImage": {
+    "image": "innovyal-pack.webp",
+    "alt": "Innovyal Lightening Action and Regenerative Action boxes with a vial, laid flat",
+    "mode": "cover",
+    "pos": "50% 40%"
+  }
+}

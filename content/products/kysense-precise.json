@@ -1,0 +1,65 @@
+{
+  "slug": "kysense-precise",
+  "brand": "kysense",
+  "order": 1,
+  "name": "Kysense Precise",
+  "kind": "HA filler for fine lines",
+  "category": "HA fillers",
+  "short": "Precise",
+  "tag": "Fine lines",
+  "h1": "Kysense Precise HA filler",
+  "summary": "Superficial lines, lip mucosa and the corners of the mouth.",
+  "lead": "A CE-marked hyaluronic acid filler that clinics use for the more superficial treatment of lines and wrinkles: the dermis, lip mucosa, oral commissures and fine lines.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Fine lines and wrinkles"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Mark",
+      "CE, by BSI (2797)"
+    ]
+  ],
+  "hero": {
+    "image": "kysense-precise.webp",
+    "alt": "Kysense Precise filler box, pale blue",
+    "mode": "photo43",
+    "bg": "#e6e6e7"
+  },
+  "science": "kysense",
+  "specs": [
+    [
+      "Indication",
+      "Superficial lines and wrinkles"
+    ],
+    [
+      "Areas",
+      "Dermis, lip mucosa, oral commissures"
+    ],
+    [
+      "Material",
+      "Crosslinked hyaluronic acid"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Certification",
+      "CE marked by BSI (2797)"
+    ],
+    [
+      "Maker",
+      "Circa Skin Ltd"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "kysense"
+}

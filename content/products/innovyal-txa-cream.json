@@ -1,0 +1,114 @@
+{
+  "slug": "innovyal-txa-cream",
+  "brand": "innovyal",
+  "order": 3,
+  "name": "Innovyal T.X.A Intense Corrector",
+  "kind": "Home-care lightening cream",
+  "category": "Skin care",
+  "short": "T.X.A Intense Corrector",
+  "tag": "Home care",
+  "h1": "Innovyal T.X.A Intense Corrector cream",
+  "summary": "A home-care cream with tranexamic acid and vitamin C.",
+  "lead": "A home-care cream that clinics pair with the Lightening Action dermbooster: tranexamic acid, niacinamide, vitamin C and 3 weights of hyaluronic acid in an airless bottle.",
+  "heroFacts": [
+    [
+      "Bottle",
+      "50 ml, 330 pumps"
+    ],
+    [
+      "Use",
+      "2 pumps, twice a day"
+    ],
+    [
+      "Skin",
+      "All types"
+    ]
+  ],
+  "hero": {
+    "image": "innovyal-txa-cream.webp",
+    "alt": "Innovyal T.X.A Intense Corrector cream in a silver airless bottle",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "What T.X.A Intense Corrector contains.",
+    "muted": "Each active has one job.",
+    "lead": "Tranexamic acid treats and prevents hyperpigmentation. Niacinamide treats dark spots. Vitamin C restores radiance. Hyaluronic acid in 3 molecular weights keeps the skin hydrated and softens wrinkles.",
+    "facts": [
+      [
+        "Tranexamic acid",
+        "Hyperpigmentation"
+      ],
+      [
+        "Niacinamide",
+        "Dark spots"
+      ],
+      [
+        "Vitamin C",
+        "Radiance"
+      ],
+      [
+        "Hyaluronic acid",
+        "Hydration, 3 weights"
+      ]
+    ],
+    "alt": "How to use the cream in four steps: clean and dry the skin, apply 2 pumps morning and evening, massage in circles until absorbed, then wear sunscreen all day.",
+    "steps": [
+      [
+        "Clean, dry skin",
+        "Morning and evening",
+        "ui:droplet"
+      ],
+      [
+        "2 pumps",
+        "Of cream",
+        "ui:hand"
+      ],
+      [
+        "Massage in",
+        "Circles, until absorbed",
+        "ui:refresh-cw"
+      ],
+      [
+        "Sunscreen",
+        "All day",
+        "ui:sun"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Format",
+      "Light white cream"
+    ],
+    [
+      "Bottle",
+      "50 ml airless glass, 330 pumps"
+    ],
+    [
+      "Designed for",
+      "Dark spots, tone, sun damage"
+    ],
+    [
+      "Use",
+      "2 pumps, morning and evening"
+    ],
+    [
+      "After use",
+      "Sunscreen all day"
+    ],
+    [
+      "Skin",
+      "All types, dermatologically tested"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ]
+  ],
+  "specsImage": {
+    "image": "innovyal-txa-range.webp",
+    "alt": "The Innovyal T.X.A Intense Corrector serum and cream beside a woman with a dab of cream on her cheek",
+    "mode": "cover",
+    "pos": "30% 50%"
+  }
+}

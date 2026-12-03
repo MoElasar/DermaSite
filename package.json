@@ -1,0 +1,13 @@
+{
+  "name": "dermacity-website",
+  "private": true,
+  "description": "The Derma City website: pages generated from content files, served by a small Node server with no dependencies.",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "preview": "node serve.mjs"
+  }
+}

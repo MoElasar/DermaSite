@@ -1,0 +1,112 @@
+{
+  "slug": "regenkit-acp",
+  "brand": "regenlab",
+  "order": 1,
+  "name": "RegenKit ACP",
+  "kind": "PRP preparation kit",
+  "category": "PRP kits",
+  "h1": "RegenKit ACP PRP preparation kit",
+  "summary": "Prepares 5 to 6 ml of PRP from 10 ml of blood.",
+  "lead": "A Class III CE-certified kit from RegenLab. Clinics prepare 5 to 6 ml of standardised PRP from 10 ml of the patient's own blood, in one closed tube.",
+  "heroFacts": [
+    [
+      "Device",
+      "Class III, CE certified"
+    ],
+    [
+      "PRP per tube",
+      "5 to 6 ml"
+    ],
+    [
+      "Centrifugation",
+      "5 minutes"
+    ]
+  ],
+  "hero": {
+    "image": "regenlab-tubes.webp",
+    "alt": "Two RegenLab blood collection tubes with blue caps, held in a gloved hand",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "How RegenKit ACP separates PRP.",
+    "muted": "A gel does the work in 5 minutes.",
+    "lead": "RegenACP tubes are pharmaceutical-grade glass under vacuum. They hold a sodium citrate anticoagulant and a separating gel that parts the plasma and platelets from the blood cells.",
+    "alt": "RegenKit ACP in four steps: blood is collected into the tube, spun for 5 minutes so the gel separates the cells, the platelets are resuspended in the plasma, and the PRP is ready to use.",
+    "steps": [
+      [
+        "Blood collection",
+        "10 ml a tube",
+        "ui:droplet"
+      ],
+      [
+        "Centrifugation",
+        "5 minutes",
+        "ui:refresh-cw"
+      ],
+      [
+        "Resuspension",
+        "Platelets in plasma",
+        "ui:test-tube-diagonal"
+      ],
+      [
+        "Ready to use",
+        "5 to 6 ml of PRP",
+        "ui:syringe"
+      ]
+    ],
+    "facts": [
+      [
+        "Platelet recovery",
+        "Over 80%"
+      ],
+      [
+        "Red blood cells removed",
+        "Over 99.7%"
+      ],
+      [
+        "Granulocytes removed",
+        "About 96.7%"
+      ],
+      [
+        "Evidence",
+        "200+ publications"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Blood sample per tube",
+      "10 ml"
+    ],
+    [
+      "PRP per tube",
+      "5 to 6 ml"
+    ],
+    [
+      "Platelet concentration, native",
+      "1.6x"
+    ],
+    [
+      "Red blood cell depletion",
+      "Over 99.7%"
+    ],
+    [
+      "Platelet recovery",
+      "Over 80%"
+    ],
+    [
+      "Anticoagulant",
+      "Sodium citrate, pH 7"
+    ],
+    [
+      "Device class",
+      "Class III, CE certified"
+    ]
+  ],
+  "specsImage": {
+    "image": "regenkit-layers.webp",
+    "alt": "A RegenKit tube after centrifugation: plasma on top, platelets on the gel surface, the separator gel, then white and red blood cells",
+    "mode": "contain",
+    "bg": "#ffffff"
+  }
+}

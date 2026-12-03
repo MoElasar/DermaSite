@@ -1,0 +1,112 @@
+{
+  "slug": "cellular-matrix",
+  "brand": "regenlab",
+  "order": 2,
+  "name": "Cellular Matrix BCT-HA",
+  "kind": "PRP and hyaluronic acid tube",
+  "category": "PRP kits",
+  "h1": "Cellular Matrix PRP and HA tubes",
+  "summary": "PRP combined with hyaluronic acid in one tube.",
+  "lead": "Class III CE-certified tubes from RegenLab. Clinics prepare about 2 ml of the patient's own PRP already combined with 2 ml of non-crosslinked hyaluronic acid, in a closed circuit.",
+  "heroFacts": [
+    [
+      "Device",
+      "Class III, CE certified"
+    ],
+    [
+      "Output",
+      "2 ml PRP with 2 ml HA"
+    ],
+    [
+      "Blood sample",
+      "4 ml a tube"
+    ]
+  ],
+  "hero": {
+    "image": "regenlab-bct-ha-tubes.webp",
+    "alt": "Two RegenLab Cellular Matrix tubes held up in a gloved hand",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "Why Cellular Matrix pairs PRP with HA.",
+    "muted": "The HA chains form a matrix for the cells.",
+    "lead": "The network of hyaluronic acid chains makes a cell-friendly matrix, and HA improves the activity of several molecules in PRP. RegenLab reports longer-lasting results in patients with osteoarthritis.",
+    "alt": "Cellular Matrix in four steps: blood is collected into the tube, spun so the gel separates the cells, the PRP is resuspended with the hyaluronic acid, and the mix is ready to use.",
+    "steps": [
+      [
+        "Blood collection",
+        "4 ml a tube",
+        "ui:droplet"
+      ],
+      [
+        "Centrifugation",
+        "Gel separates cells",
+        "ui:refresh-cw"
+      ],
+      [
+        "Resuspension",
+        "PRP mixes with HA",
+        "ui:test-tube-diagonal"
+      ],
+      [
+        "Ready to use",
+        "2 ml PRP, 2 ml HA",
+        "ui:syringe"
+      ]
+    ],
+    "facts": [
+      [
+        "Hyaluronic acid",
+        "2 ml at 20 mg/ml"
+      ],
+      [
+        "HA source",
+        "Bacterial fermentation"
+      ],
+      [
+        "Platelet recovery",
+        "Over 70%"
+      ],
+      [
+        "Red blood cells removed",
+        "99.5%"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Blood sample per tube",
+      "4 ml"
+    ],
+    [
+      "Output per tube",
+      "About 2 ml PRP with 2 ml HA"
+    ],
+    [
+      "Hyaluronic acid",
+      "40 mg, non-crosslinked"
+    ],
+    [
+      "Granulocyte depletion",
+      "Over 70%"
+    ],
+    [
+      "Red blood cell depletion",
+      "99.5%"
+    ],
+    [
+      "Platelet recovery",
+      "Over 70%"
+    ],
+    [
+      "Device class",
+      "Class III, CE certified"
+    ]
+  ],
+  "specsImage": {
+    "image": "regenlab-bct-ha-layers.webp",
+    "alt": "A Cellular Matrix tube after centrifugation: hyaluronic acid, plasma, platelets on the gel, the separator gel, then white and red blood cells",
+    "mode": "contain",
+    "bg": "#ffffff"
+  }
+}

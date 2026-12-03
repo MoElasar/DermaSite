@@ -1,0 +1,26 @@
+# pages written by "node build.mjs" (Render builds them again on every deploy)
+/*.html
+/brands/
+/products/
+/news/
+/sitemap.xml
+/robots.txt
+
+# this computer only: the preview database and any secrets
+/.data/
+.env
+.env.*
+!.env.example
+
+# working files that are not part of the site
+/.playwright-mcp/
+/.taste-skill/
+/shots/
+/client-raw/
+*.xlsx
+# source documents dropped in the top folder (briefs, decks, pictures from chat apps): kept on this computer only
+/*.pdf
+/*.jpeg
+/*.docx
+/*.pptx
+node_modules/

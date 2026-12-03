@@ -1,0 +1,112 @@
+{
+  "slug": "ghc-mask-and-essence",
+  "brand": "jbp",
+  "order": 2,
+  "name": "GHC mask and essence",
+  "kind": "Placenta mask and serum",
+  "category": "Skin care",
+  "h1": "GHC placenta mask and essence",
+  "summary": "A hydro-gel mask with CoQ10 and a placenta serum.",
+  "lead": "Two topical products from Japan Bio Products that clinics offer after treatment: a hydro-gel 3D mask with CoQ10, worn for 15 to 25 minutes, and a serum with collagen and ceramide.",
+  "heroFacts": [
+    [
+      "Mask",
+      "15 to 25 minutes"
+    ],
+    [
+      "Base",
+      "Human placental extract"
+    ],
+    [
+      "Use",
+      "Topical only"
+    ]
+  ],
+  "hero": {
+    "image": "jbp-ghc-set.webp",
+    "alt": "A pink GHC Essence case of placenta extract vials, two vials in front",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "What the GHC mask and essence contain.",
+    "muted": "Both start from placental extract.",
+    "lead": "In the mask, CoQ10 helps with pigmentation and wrinkles, and tartaric acid leaves the skin soft. The essence adds collagen, hyaluronic acid, polyglutamic acid and ceramide for firmness and moisture.",
+    "facts": [
+      [
+        "Mask actives",
+        "Placental extract, CoQ10"
+      ],
+      [
+        "Essence actives",
+        "Collagen, HA, ceramide"
+      ],
+      [
+        "Mask time",
+        "15 to 25 minutes"
+      ],
+      [
+        "Essence",
+        "Not for injection"
+      ]
+    ],
+    "alt": "The GHC mask in four steps: unfold it, place it on the face and nose, stretch it over the neck, and leave it on for 15 to 25 minutes.",
+    "steps": [
+      [
+        "Unfold the mask",
+        "Gently",
+        "ui:layers"
+      ],
+      [
+        "Face and nose",
+        "Position it",
+        "ui:smile"
+      ],
+      [
+        "Over the neck",
+        "Stretch for lift",
+        "ui:move-vertical"
+      ],
+      [
+        "Leave on",
+        "15 to 25 minutes",
+        "ui:timer"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "GHC 3D mask",
+      "Hydro-gel mask with CoQ10"
+    ],
+    [
+      "Mask use",
+      "Face and neck, 15 to 25 minutes"
+    ],
+    [
+      "Mask aims",
+      "Elasticity, moisture, tone"
+    ],
+    [
+      "GHC essence",
+      "Serum with placental extract"
+    ],
+    [
+      "Essence use",
+      "A small drop on problem spots"
+    ],
+    [
+      "Essence aims",
+      "Blotches, blemishes, wrinkles"
+    ],
+    [
+      "Maker",
+      "Japan Bio Products Co., Ltd."
+    ]
+  ],
+  "specsImage": {
+    "image": "jbp-ghc-mask.webp",
+    "alt": "The pink box of the GHC Placental 3D Mask with CoQ10",
+    "mode": "contain",
+    "bg": "#ffffff"
+  }
+}

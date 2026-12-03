@@ -1,0 +1,114 @@
+{
+  "slug": "innovyal-regenerative-action",
+  "brand": "innovyal",
+  "order": 2,
+  "name": "Innovyal Regenerative Action",
+  "kind": "Dermbooster for skin regeneration",
+  "category": "Dermboosters",
+  "short": "Regenerative Action",
+  "tag": "Regeneration",
+  "h1": "Innovyal Regenerative Action dermbooster",
+  "summary": "Hyaluronic acid with polynucleotides (PDRN).",
+  "lead": "An injectable dermbooster for clinics: hyaluronic acid with polynucleotides (PDRN), designed for anti-ageing and skin regeneration through collagen and elastin stimulation.",
+  "heroFacts": [
+    [
+      "Box",
+      "3 sterile vials of 3 ml"
+    ],
+    [
+      "Biopolymer complex",
+      "37.5 mg a vial"
+    ],
+    [
+      "Use",
+      "Single use"
+    ]
+  ],
+  "hero": {
+    "image": "innovyal-regenerative-vials.webp",
+    "alt": "Three vials of Innovyal Regenerative Action dermbooster",
+    "mode": "cut"
+  },
+  "science": {
+    "heading": "How Boost and Shield protects Regenerative Action.",
+    "muted": "The formula stays stable.",
+    "lead": "The patented Boost and Shield technology from Louna Aesthetics preserves the natural properties of hyaluronic acid and shields the polynucleotides from free radicals. Innovyal designs it to reduce fine lines and improve skin texture.",
+    "facts": [
+      [
+        "Biopolymer complex",
+        "37.5 mg a vial"
+      ],
+      [
+        "Niacinamide, vitamin B3",
+        "45 mg a vial"
+      ],
+      [
+        "Works through",
+        "Collagen and elastin"
+      ],
+      [
+        "Vials",
+        "Sterile, single use"
+      ]
+    ],
+    "alt": "Boost and Shield in four steps: hyaluronic acid, polynucleotides added, shielded from free radicals, a stable formula in a sterile vial.",
+    "steps": [
+      [
+        "Hyaluronic acid",
+        "Natural properties kept",
+        "ui:droplet"
+      ],
+      [
+        "Polynucleotides",
+        "Added to the base",
+        "ui:plus"
+      ],
+      [
+        "Boost and Shield",
+        "Guards from free radicals",
+        "ui:shield"
+      ],
+      [
+        "Stable formula",
+        "3 ml sterile vial",
+        "ui:circle-check"
+      ]
+    ]
+  },
+  "specs": [
+    [
+      "Actives",
+      "HA, polynucleotides, niacinamide"
+    ],
+    [
+      "Per vial",
+      "Complex 37.5 mg, B3 45 mg"
+    ],
+    [
+      "Volume",
+      "3 ml, 0.10 fl. oz."
+    ],
+    [
+      "Box",
+      "3 sterile vials"
+    ],
+    [
+      "Use",
+      "Single use, by a practitioner"
+    ],
+    [
+      "Designed for",
+      "Fine lines, texture, regeneration"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ]
+  ],
+  "specsImage": {
+    "image": "innovyal-portrait-duo.webp",
+    "alt": "Two women with clear, even skin, from the Innovyal campaign",
+    "mode": "cover",
+    "pos": "40% 30%"
+  }
+}

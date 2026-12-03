@@ -1,0 +1,65 @@
+{
+  "slug": "kysense-extreme",
+  "brand": "kysense",
+  "order": 4,
+  "name": "Kysense Extreme",
+  "kind": "HA filler for lost volume",
+  "category": "HA fillers",
+  "short": "Extreme",
+  "tag": "Restore",
+  "h1": "Kysense Extreme HA filler",
+  "summary": "Restores lost volume in the cheeks, chin, jawline and temples.",
+  "lead": "A CE-marked hyaluronic acid filler that clinics use to restore volume in the cheeks, chin, jawline and temples. 1 of 4 fillers in the Kysense range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Lost facial volume"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Mark",
+      "CE, by BSI (2797)"
+    ]
+  ],
+  "hero": {
+    "image": "kysense-extreme.webp",
+    "alt": "Kysense Extreme filler box, deep blue",
+    "mode": "photo43",
+    "bg": "#e6e6e7"
+  },
+  "science": "kysense",
+  "specs": [
+    [
+      "Indication",
+      "Restoring facial volume"
+    ],
+    [
+      "Areas",
+      "Cheeks, chin, jawline, temples"
+    ],
+    [
+      "Material",
+      "Crosslinked hyaluronic acid"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Certification",
+      "CE marked by BSI (2797)"
+    ],
+    [
+      "Maker",
+      "Circa Skin Ltd"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "kysense"
+}

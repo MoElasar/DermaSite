@@ -1,0 +1,65 @@
+{
+  "slug": "kysense-volume",
+  "brand": "kysense",
+  "order": 3,
+  "name": "Kysense Volume",
+  "kind": "HA filler for facial volume",
+  "category": "HA fillers",
+  "short": "Volume",
+  "tag": "Contour",
+  "h1": "Kysense Volume HA filler",
+  "summary": "Adds volume to the cheeks, chin, jawline and temples.",
+  "lead": "A CE-marked hyaluronic acid filler that clinics use to improve volume in the cheeks, chin, jawline and temples. 1 of 4 fillers in the Kysense range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Cheeks, chin, jawline"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Mark",
+      "CE, by BSI (2797)"
+    ]
+  ],
+  "hero": {
+    "image": "kysense-volume.webp",
+    "alt": "Kysense Volume filler box, royal blue",
+    "mode": "photo43",
+    "bg": "#e6e6e7"
+  },
+  "science": "kysense",
+  "specs": [
+    [
+      "Indication",
+      "Improving facial volume"
+    ],
+    [
+      "Areas",
+      "Cheeks, chin, jawline, temples"
+    ],
+    [
+      "Material",
+      "Crosslinked hyaluronic acid"
+    ],
+    [
+      "Results",
+      "Up to 12 months"
+    ],
+    [
+      "Certification",
+      "CE marked by BSI (2797)"
+    ],
+    [
+      "Maker",
+      "Circa Skin Ltd"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "kysense"
+}
