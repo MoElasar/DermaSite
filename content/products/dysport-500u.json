@@ -1,0 +1,121 @@
+{
+  "slug": "dysport-500u",
+  "brand": "dysport",
+  "order": 1,
+  "name": "Dysport 500U",
+  "kind": "Botulinum toxin type A",
+  "category": "Botulinum toxin",
+  "h1": "Dysport 500U botulinum toxin type A",
+  "summary": "A vial of 500 units of abobotulinumtoxinA, as a powder for solution for injection.",
+  "lead": "Ipsen’s abobotulinumtoxinA in a vial of 500 units, as a powder for solution for injection. Ipsen’s brochure names three approved aesthetic indications: glabellar lines, lateral canthal lines and axillary hyperhidrosis. This page is for healthcare professionals.",
+  "heroFacts": [
+    [
+      "Vial",
+      "500 units"
+    ],
+    [
+      "Active substance",
+      "AbobotulinumtoxinA"
+    ],
+    [
+      "Aesthetic indications",
+      "3"
+    ]
+  ],
+  "hero": {
+    "image": "dysport-vial.webp",
+    "alt": "A vial of Dysport 500 units from Ipsen, with a white and green label",
+    "mode": "photo"
+  },
+  "science": "dysport",
+  "use": {
+    "heading": "Dysport 500U in the clinic",
+    "lead": "The dose Ipsen prints for each approved aesthetic indication.",
+    "rows": [
+      [
+        "Glabellar lines",
+        "50 U in total: 5 injection sites, 10 U a site"
+      ],
+      [
+        "Lateral canthal lines",
+        "60 U in total: 30 U a side, 10 U at most for each point"
+      ],
+      [
+        "Axillary hyperhidrosis",
+        "200 U in total: 100 U for each axilla, 10 intradermal sites, 10 U a site"
+      ],
+      [
+        "Reconstitution",
+        "2.5 mL of preservative-free 0.9% sodium chloride for a 500 U vial"
+      ],
+      [
+        "Final concentration",
+        "100 U in 0.5 mL"
+      ],
+      [
+        "On the syringe",
+        "1 calibration = 0.01 mL = 2 U"
+      ]
+    ],
+    "image": {
+      "image": "dysport-glabellar.webp",
+      "alt": "A drawing of the muscles between the eyebrows with five injection points for glabellar lines, 10 units at each: two in each corrugator and one in the procerus"
+    },
+    "caption": "The five injection points for glabellar lines, as Ipsen draws them.",
+    "source": "Source: Ipsen’s Dysport brochure, which names the Dysport Summary of Product Characteristics as its source. Always follow the Summary of Product Characteristics."
+  },
+  "specs": [
+    [
+      "Active substance",
+      "AbobotulinumtoxinA: Clostridium botulinum type A toxin-haemagglutinin complex"
+    ],
+    [
+      "Strength",
+      "500 units a vial"
+    ],
+    [
+      "Pharmaceutical form",
+      "Powder for solution for injection"
+    ],
+    [
+      "Printed on the vial",
+      "For SC / IM use"
+    ],
+    [
+      "Approved aesthetic indications",
+      "Glabellar lines, lateral canthal lines, axillary hyperhidrosis"
+    ],
+    [
+      "Units",
+      "Specific to Dysport, not interchangeable with other botulinum toxins"
+    ],
+    [
+      "Maker",
+      "Ipsen"
+    ],
+    [
+      "To report a side effect",
+      "Ipsen Pharmacovigilance: pharmacovigilance.ksa@ipsen.com"
+    ],
+    [
+      "Medical information",
+      "Ipsen Medical Information: Medinfo.ksa@ipsen.com"
+    ]
+  ],
+  "specsImage": {
+    "image": "dysport-reconstitution.webp",
+    "alt": "A Dysport 500 unit vial and a 2.5 mL ampoule of 0.9% sodium chloride, with the final concentration: 100 units in 0.5 mL",
+    "mode": "contain",
+    "bg": "#06255a"
+  },
+  "docs": [
+    "dysport-doc-indications.webp",
+    "dysport-doc-glabellar.webp",
+    "dysport-doc-canthal.webp",
+    "dysport-doc-axillary.webp",
+    "dysport-doc-reconstitution.webp",
+    "dysport-doc-results.webp"
+  ],
+  "evidence": "dysport",
+  "callouts": false
+}

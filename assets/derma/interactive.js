@@ -2,86 +2,13 @@
 // readable state) and rests under prefers-reduced-motion.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+// words a script writes into the page: the Arabic pages carry their own (window.DC_T, set in templates/i18n.mjs)
+const T = (s) => (window.DC_T && window.DC_T[s]) || s;
 
-/* ------------------------------------------------------------------ the product showcase in the home hero
-   One product stands in front, its neighbours wait at the sides. Click a neighbour, use the arrows or the
-   dots, drag sideways, or press the arrow keys. The product in front leans toward the pointer. */
-function showcase(root) {
-  const items = [...root.querySelectorAll('.showcase__item')];
-  const dots = [...root.querySelectorAll('.showcase__dot')];
-  const info = root.querySelector('.showcase__info');
-  const [brand, name, line] = ['brand', 'name', 'line'].map((k) => root.querySelector(`.showcase__${k}`));
-  const n = items.length;
-  if (n < 2) return;
-  let cur = 0, timer = 0, touched = false;
-  root.classList.add('is-live');
-
-  const place = () => {
-    items.forEach((el, i) => {
-      let o = i - cur;
-      if (o > n / 2) o -= n; else if (o < -n / 2) o += n;      // the row wraps round
-      const a = Math.abs(o);
-      el.style.setProperty('--x', `${o * 30}%`);
-      el.style.setProperty('--s', a === 0 ? '1' : a === 1 ? '0.5' : '0.36');
-      el.style.opacity = a === 0 ? '1' : a === 1 ? '0.45' : '0';
-      el.style.zIndex = String(10 - a);
-      el.style.pointerEvents = a > 1 ? 'none' : '';
-      el.classList.toggle('is-on', a === 0);
-      el.tabIndex = a === 0 ? 0 : -1;
-      el.setAttribute('aria-hidden', a === 0 ? 'false' : 'true');
-    });
-    dots.forEach((d, i) => { d.classList.toggle('is-on', i === cur); d.setAttribute('aria-selected', i === cur ? 'true' : 'false'); });
-    const el = items[cur];
-    info.classList.remove('is-in');
-    requestAnimationFrame(() => {
-      brand.textContent = el.dataset.brand; name.textContent = el.dataset.name; line.textContent = el.dataset.line;
-      info.classList.add('is-in');
-    });
-  };
-  const go = (i) => { cur = (i + n) % n; place(); };
-  const stop = () => { touched = true; clearInterval(timer); };
-
-  root.addEventListener('click', (e) => {
-    const item = e.target.closest('.showcase__item');
-    if (item) { const i = items.indexOf(item); if (i !== cur) { e.preventDefault(); stop(); go(i); } return; }
-    const dot = e.target.closest('.showcase__dot');
-    if (dot) { stop(); go(dots.indexOf(dot)); return; }
-    const btn = e.target.closest('[data-dir]');
-    if (btn) { stop(); go(cur + Number(btn.dataset.dir)); }
-  });
-  root.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') { stop(); go(cur + 1); } else if (e.key === 'ArrowLeft') { stop(); go(cur - 1); }
-  });
-
-  // drag or swipe sideways
-  let x0 = null, dragged = false;
-  root.addEventListener('pointerdown', (e) => { if (!e.target.closest('button')) { x0 = e.clientX; dragged = false; } });
-  root.addEventListener('pointermove', (e) => {
-    if (x0 !== null && Math.abs(e.clientX - x0) > 44) { stop(); go(cur + (e.clientX < x0 ? 1 : -1)); x0 = null; dragged = true; }
-    if (!fine || reduced) return;
-    const r = root.getBoundingClientRect();
-    const px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
-    root.style.setProperty('--ry', `${(px * 16).toFixed(2)}deg`);
-    root.style.setProperty('--rx', `${(-py * 10).toFixed(2)}deg`);
-  });
-  const end = () => { x0 = null; };
-  root.addEventListener('pointerup', end);
-  root.addEventListener('pointercancel', end);
-  root.addEventListener('pointerleave', () => { end(); root.style.setProperty('--ry', '0deg'); root.style.setProperty('--rx', '0deg'); });
-  root.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); dragged = false; } }, true);
-
-  place();
-  // it turns by itself until the visitor touches it
-  if (!reduced) {
-    timer = setInterval(() => { if (!touched && !document.hidden && root.getBoundingClientRect().bottom > 80) go(cur + 1); }, 3200);
-    root.addEventListener('pointerenter', stop, { once: true });
-    root.addEventListener('focusin', stop, { once: true });
-  }
-}
-
-/* ------------------------------------------------------------------ the Kysense face map
-   Point at (or tap, or tab to) an area of the face: the fillers that treat it light up in the list.
-   Point at a filler in the list: its areas light up on the face. */
+/* ------------------------------------------------------------------ the face map (templates/face.mjs)
+   Point at (or tap, or tab to) an area of the face: the products that treat it light up in the list.
+   Point at a product in the list: its areas light up on the face. An area has two elements, its pin on the 3D head
+   (assets/derma/face3d.js) and its shape on the flat drawing: both carry the same data-zone and go on together. */
 function faceMap(root) {
   const section = root.closest('section') || document;
   const zones = [...root.querySelectorAll('.zone')];
@@ -89,6 +16,7 @@ function faceMap(root) {
   const read = root.querySelector('.facemap__read');
   const rest = read ? read.innerHTML : '';
   const names = Object.fromEntries(rows.map((r) => [r.dataset.filler, r.querySelector('.rows__name').textContent.trim()]));
+  const brand = root.dataset.brand ? `${root.dataset.brand} ` : '';
 
   const clear = () => {
     zones.forEach((z) => z.classList.remove('is-on'));
@@ -97,9 +25,9 @@ function faceMap(root) {
   };
   const showZone = (z) => {
     const fillers = z.dataset.fillers.split(' ');
-    zones.forEach((x) => x.classList.toggle('is-on', x === z));
+    zones.forEach((x) => x.classList.toggle('is-on', x.dataset.zone === z.dataset.zone));
     rows.forEach((r) => { const m = fillers.includes(r.dataset.filler); r.classList.toggle('is-match', m); r.classList.toggle('is-dim', !m); });
-    if (read) read.innerHTML = `<strong>${z.dataset.label}</strong> <span>Kysense ${fillers.map((f) => names[f]).join(' or ')}</span>`;
+    if (read) read.innerHTML = `<strong>${z.dataset.label}</strong> <span>${brand}${fillers.map((f) => names[f]).join(` ${T('or')} `)}</span>`;
     root.classList.add('is-used');
   };
   const showFiller = (row) => {
@@ -107,7 +35,7 @@ function faceMap(root) {
     const hit = zones.filter((z) => z.dataset.fillers.split(' ').includes(f));
     zones.forEach((z) => z.classList.toggle('is-on', hit.includes(z)));
     rows.forEach((r) => { r.classList.toggle('is-match', r === row); r.classList.toggle('is-dim', r !== row); });
-    if (read) read.innerHTML = `<strong>Kysense ${names[f]}</strong> <span>${hit.map((z) => z.dataset.label.toLowerCase()).join(', ')}</span>`;
+    if (read) read.innerHTML = `<strong>${brand}${names[f]}</strong> <span>${[...new Set(hit.map((z) => z.dataset.label))].join(', ')}</span>`;
     root.classList.add('is-used');
   };
   zones.forEach((z) => {
@@ -120,6 +48,7 @@ function faceMap(root) {
     r.addEventListener('focusin', () => showFiller(r));
   });
   root.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') clear(); });
+  root.addEventListener('facemap:clear', clear);                 // the 3D head (face3d.js): the pointer left every area
   const list = rows[0] && rows[0].parentElement;
   if (list) list.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') clear(); });
 }
@@ -170,7 +99,6 @@ function tilt() {
 }
 
 const run = (sel, fn) => document.querySelectorAll(sel).forEach((el) => { try { fn(el); } catch (e) { console.warn('interactive.js', sel, e); } });
-run('[data-showcase]', showcase);
 run('[data-facemap]', faceMap);
 run('[data-prplab]', prpLab);
 tilt();

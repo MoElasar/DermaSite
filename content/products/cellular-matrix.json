@@ -88,7 +88,7 @@
     ],
     [
       "Granulocyte depletion",
-      "Over 70%"
+      "94.3%"
     ],
     [
       "Red blood cell depletion",
@@ -108,5 +108,10 @@
     "alt": "A Cellular Matrix tube after centrifugation: hyaluronic acid, plasma, platelets on the gel, the separator gel, then white and red blood cells",
     "mode": "contain",
     "bg": "#ffffff"
-  }
+  },
+  "docs": [
+    "regenlab-doc-ha-platform.webp",
+    "regenlab-doc-ha-prp.webp",
+    "regenlab-doc-ha-combo.webp"
+  ]
 }

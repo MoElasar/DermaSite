@@ -23,9 +23,9 @@
     ]
   ],
   "hero": {
-    "image": "jbp-curacen.webp",
-    "alt": "An amber bottle of Curacen Essence placenta extract",
-    "mode": "cut"
+    "image": "jbp-curacen-vial.webp",
+    "alt": "A vial of Curacen Essence: amber glass, a silver cap and a red and white label",
+    "mode": "photo43"
   },
   "science": {
     "heading": "Why Curacen uses placenta extract.",
@@ -104,9 +104,10 @@
     ]
   ],
   "specsImage": {
-    "image": "jbp-ampoules.webp",
-    "alt": "A burgundy case of amber JBP placenta extract vials",
-    "mode": "contain",
-    "bg": "#ffffff"
-  }
+    "image": "jbp-curacen-pair.webp",
+    "alt": "Two vials of Curacen Essence in front of their burgundy boxes",
+    "mode": "cover",
+    "pos": "42% 62%"
+  },
+  "docs": "jbp"
 }

@@ -1,0 +1,119 @@
+{
+  "slug": "louna-glossy-lips",
+  "brand": "louna-fillers",
+  "order": 4,
+  "name": "LOUNA Fillers Glossy Lips",
+  "kind": "HA filler for lips",
+  "category": "HA fillers",
+  "short": "Glossy Lips",
+  "tag": "Enhance",
+  "h1": "LOUNA Fillers Glossy Lips HA filler",
+  "summary": "Defines, augments and hydrates the lips.",
+  "lead": "A hyaluronic acid filler with niacinamide, injected into the deep dermis or the mucosa of the lips to define, augment and hydrate them. 1 of 4 fillers in the LOUNA range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Lips"
+    ],
+    [
+      "Boosting Complex",
+      "25 mg/mL"
+    ],
+    [
+      "Injected into",
+      "Deep dermis or the lip mucosa"
+    ]
+  ],
+  "hero": {
+    "image": "louna-box-glossy-lips.webp",
+    "alt": "LOUNA Fillers Glossy Lips box, white with a coral pink end",
+    "mode": "cut"
+  },
+  "science": "louna-fillers",
+  "use": {
+    "heading": "Glossy Lips in the clinic",
+    "rows": [
+      [
+        "Task",
+        "Enhance"
+      ],
+      [
+        "Indications",
+        "Lips definition, lips augmentation, lips hydration"
+      ],
+      [
+        "Injected into",
+        "Deep dermis or the lip mucosa"
+      ],
+      [
+        "Volumizing power",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "Needles in the box",
+        "1 × 27G ½ and 1 × 30G ½"
+      ],
+      [
+        "Syringe",
+        "1 mL"
+      ]
+    ],
+    "image": {
+      "image": "louna-areas-glossy-lips.webp",
+      "alt": "A woman’s face with the lips marked in pink, the injection area of Glossy Lips"
+    },
+    "caption": "The injection areas, as the maker marks them.",
+    "source": "Source: the maker’s LOUNA Fillers products sheet. Always follow the instructions for use in the box."
+  },
+  "specs": [
+    [
+      "Indications",
+      "Lips definition, lips augmentation, lips hydration"
+    ],
+    [
+      "Composition",
+      "Boosting Complex (hyaluronic acid and niacinamide) 25 mg/mL, with lidocaine"
+    ],
+    [
+      "Presentation",
+      "Injectable sterile gel in a prefilled syringe"
+    ],
+    [
+      "Syringe",
+      "1 mL"
+    ],
+    [
+      "Pack",
+      "2 syringes, each in its own blister"
+    ],
+    [
+      "Needles",
+      "1 × 27G ½ and 1 × 30G ½"
+    ],
+    [
+      "Technology",
+      "Boost & Fusion"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "louna-fillers",
+  "docs": [
+    "louna-doc-range.webp",
+    "louna-doc-areas.webp",
+    "louna-doc-steps.webp",
+    "louna-doc-why.webp",
+    "louna-doc-benefits.webp",
+    "louna-doc-collagen.webp"
+  ],
+  "evidence": "louna-fillers"
+}

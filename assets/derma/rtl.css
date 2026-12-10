@@ -1,0 +1,60 @@
+/* The Arabic pages (/ar/): loaded only there, after every other sheet. The pages are the English ones with
+   dir="rtl", so anything set with logical sides (inline-start, inline-end) turns round by itself. This sheet
+   holds what does not: Arabic type, arrows, and the kit's rules that name a physical side (the kit's own
+   sheets are not edited). */
+
+/* ---- type ---- */
+/* Arabic letters join: tracking pulls them apart, so there is none (drawn lettering in an svg keeps its own). */
+[dir="rtl"] { --display-tracking: 0em; --display-tracking-xl: 0em; }
+[dir="rtl"] body *:not(svg):not(svg *) { letter-spacing: 0 !important; }
+/* the marks above and below Arabic letters need more room between lines than Latin capitals do */
+[dir="rtl"] :is(h1, h2, .t-display, .t-h1, .t-h2) { line-height: 1.3 !important; }
+[dir="rtl"] :is(h3, h4, .t-h3) { line-height: 1.4 !important; }
+[dir="rtl"] body { line-height: 1.7; }
+[dir="rtl"] .t-lead, [dir="rtl"] p { line-height: 1.75; }
+/* Arabic has no italics: the lines set in the italic serif stand upright in the Arabic face */
+[dir="rtl"] em, [dir="rtl"] :is(.abt__second, .bwheel__word, .field__sub), [dir="rtl"] .fbar__t:nth-of-type(even) { font-style: normal; font-family: var(--font-display); }
+[dir="rtl"] :is(.abt__second, .field__sub) { line-height: 1.5; }
+[dir="rtl"] :is(.field__word, .door__word, .door__beyond) { line-height: 1.3; }
+
+/* lettering drawn in an svg is Latin, and so is the map's scale ("100 m", written by the kit's map).
+   Phone numbers and @names are kept in order by the build (templates/i18n.mjs wraps them in isolates). */
+[dir="rtl"] svg, [dir="rtl"] .cx-map__scale { direction: ltr; }
+
+/* ---- moving rows run the same way in both languages: their tracks are laid out left to right ---- */
+[dir="rtl"] .fbar__in, [dir="rtl"] .sloop { direction: ltr; }
+
+/* ---- arrows point the way the page reads ---- */
+[dir="rtl"] .btn--arrow::after, [dir="rtl"] .link::after { content: "\2190"; }
+[dir="rtl"] .m-arrow { scale: -1 1; margin-right: 0; margin-left: -2px; }
+html[dir="rtl"]:is([data-buttons="pill"], [data-buttons="arrow"]) .btn::after { scale: -1 1; }
+[dir="rtl"] :is(.fbar__go, .door__pull, .gate__about, .pstack__nav, .visit__back, .tl__nav, .post__go, .card__go, .crumbs) svg { scale: -1 1; }
+@media (hover: hover) and (pointer: fine) {
+  [dir="rtl"] .btn--arrow:hover::after, [dir="rtl"] .link:hover::after,
+  html[dir="rtl"]:is([data-buttons="pill"], [data-buttons="arrow"]) .btn:hover::after,
+  html[dir="rtl"]:not([data-motion="off"]) :is(.btn--arrow, .link):hover::after { transform: translateX(-3px); }
+}
+html[dir="rtl"]:not([data-motion="off"]) :is(.btn--arrow, .link):focus-visible::after { transform: translateX(-3px); }
+/* the line under the current step of the visit form grows from the right */
+[dir="rtl"] .visit__tabs button::after { transform-origin: right; }
+
+/* ---- the kit: rules that name a side ---- */
+[dir="rtl"] .section-head--center, [dir="rtl"] .cta-type { text-align: start; }
+[dir="rtl"] .footer__mark .mark, [dir="rtl"] .footer .nav__logo .mark { margin-right: 0; margin-left: 0.18em; }
+[dir="rtl"] .footer__nav .socials { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .hours dt.is-today::after { margin-left: 0; margin-right: var(--s-2); }
+[dir="rtl"] .rows__value, [dir="rtl"] .visit__rows > li > :last-child, [dir="rtl"] .hero__facts--col dd { text-align: left; }
+[dir="rtl"] .stat__unit { margin-left: 0; margin-right: 0.2em; }
+[dir="rtl"] .card--plan h3 .badge { margin-left: 0; margin-right: var(--s-2); }
+@media (min-width: 640px) {
+  [dir="rtl"] .result { padding-left: 0; padding-right: 40px; border-left: 0; border-right: 1px solid var(--c-border); }
+}
+@media (max-width: 1023px) {
+  [dir="rtl"] .nav.is-open .nav__link[aria-current="page"]::after { left: auto; right: 0; }
+  [dir="rtl"] .visit__rows > li > :last-child, [dir="rtl"] .hero__facts--col dd { text-align: right; }
+  [dir="rtl"] .nav:not(.is-open) .nav__actions { margin-left: 0; margin-right: auto; }
+}
+
+/* ---- product pages: the half dot fills from the reading side, the arrows of the full-size page point the reading way ---- */
+[dir="rtl"] .power__dots i.is-half { background: linear-gradient(270deg, var(--tint, var(--accent)) 50%, transparent 50%); }
+[dir="rtl"] .lightbox__btn svg { scale: -1 1; }

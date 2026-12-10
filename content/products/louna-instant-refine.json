@@ -1,0 +1,119 @@
+{
+  "slug": "louna-instant-refine",
+  "brand": "louna-fillers",
+  "order": 1,
+  "name": "LOUNA Fillers Instant Refine",
+  "kind": "HA filler for fine lines",
+  "category": "HA fillers",
+  "short": "Instant Refine",
+  "tag": "Correct",
+  "h1": "LOUNA Fillers Instant Refine HA filler",
+  "summary": "Corrects peri-oral lines, fine lines and the tear trough.",
+  "lead": "A hyaluronic acid filler with niacinamide, injected into the dermis to correct peri-oral lines, fine lines and the tear trough. 1 of 4 fillers in the LOUNA range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Fine lines, tear trough"
+    ],
+    [
+      "Boosting Complex",
+      "22.5 mg/mL"
+    ],
+    [
+      "Injected into",
+      "The dermis"
+    ]
+  ],
+  "hero": {
+    "image": "louna-box-instant-refine.webp",
+    "alt": "LOUNA Fillers Instant Refine box, white with a pale green end",
+    "mode": "cut"
+  },
+  "science": "louna-fillers",
+  "use": {
+    "heading": "Instant Refine in the clinic",
+    "rows": [
+      [
+        "Task",
+        "Correct"
+      ],
+      [
+        "Indications",
+        "Peri-oral lines, fine lines, tear trough correction"
+      ],
+      [
+        "Injected into",
+        "The dermis"
+      ],
+      [
+        "Volumizing power",
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        "Needles in the box",
+        "2 × 30G ½"
+      ],
+      [
+        "Syringe",
+        "1 mL"
+      ]
+    ],
+    "image": {
+      "image": "louna-areas-instant-refine.webp",
+      "alt": "A woman’s face with pale green dots under the eye and around the mouth, the injection areas of Instant Refine"
+    },
+    "caption": "The injection areas, as the maker marks them.",
+    "source": "Source: the maker’s LOUNA Fillers products sheet. Always follow the instructions for use in the box."
+  },
+  "specs": [
+    [
+      "Indications",
+      "Peri-oral lines, fine lines, tear trough correction"
+    ],
+    [
+      "Composition",
+      "Boosting Complex (hyaluronic acid and niacinamide) 22.5 mg/mL, with lidocaine"
+    ],
+    [
+      "Presentation",
+      "Injectable sterile gel in a prefilled syringe"
+    ],
+    [
+      "Syringe",
+      "1 mL"
+    ],
+    [
+      "Pack",
+      "2 syringes, each in its own blister"
+    ],
+    [
+      "Needles",
+      "2 × 30G ½"
+    ],
+    [
+      "Technology",
+      "Boost & Fusion"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "louna-fillers",
+  "docs": [
+    "louna-doc-range.webp",
+    "louna-doc-areas.webp",
+    "louna-doc-steps.webp",
+    "louna-doc-why.webp",
+    "louna-doc-benefits.webp",
+    "louna-doc-collagen.webp"
+  ],
+  "evidence": "louna-fillers"
+}

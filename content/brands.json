@@ -82,7 +82,67 @@
         ]
       ]
     },
-    "tint": "#1d5a96"
+    "docs": {
+      "heading": "From the maker’s documents.",
+      "muted": "Open a page to read it at full size.",
+      "lead": "Pages from RegenLab’s technology brochures and the RegenKit-BCT data sheet, as RegenLab prints them.",
+      "items": [
+        {
+          "image": "regenlab-doc-platform.webp",
+          "alt": "RegenLab tubes at each step: whole blood collection, centrifugation, the separator gel under the plasma, PRP collection",
+          "title": "From blood to PRP in one tube",
+          "note": "Blood collection, one centrifugation, then the separator gel holds the blood cells under the plasma.",
+          "source": "Regen BCT technology brochure (V2408), page 3",
+          "group": "PRP"
+        },
+        {
+          "image": "regenlab-doc-prp.webp",
+          "alt": "A page on what RegenPRP is, with a table of the Regen BCT device properties",
+          "title": "What RegenPRP is",
+          "note": "Platelets, plasma, and the performance table of the Regen BCT tube.",
+          "source": "Regen BCT technology brochure (V2408), page 2",
+          "group": "PRP"
+        },
+        {
+          "image": "regenlab-doc-directions.webp",
+          "alt": "Five pictograms of preparing PRP: blood collection, mixing, centrifugation for 5 minutes at 1500 g, the layers in the tube, homogenisation",
+          "title": "Directions for use, in pictures",
+          "note": "Collection, centrifugation for 5 minutes at 1500 g, then homogenisation.",
+          "source": "RegenKit-BCT technical data sheet (V2409), page 2",
+          "group": "PRP"
+        },
+        {
+          "image": "regenlab-doc-ha-platform.webp",
+          "alt": "Five photographs of preparing RegenPRP-HA, and a tube with its layers named",
+          "title": "PRP and HA in one tube",
+          "note": "The five steps of the preparation, and the layers of the tube after centrifugation.",
+          "source": "RegenPRP-HA skin brochure (V2402), page 3",
+          "group": "PRP with HA"
+        },
+        {
+          "image": "regenlab-doc-ha-prp.webp",
+          "alt": "A page on what RegenPRP is, with the standardised performance table of RegenPRP-HA",
+          "title": "RegenPRP-HA in figures",
+          "note": "The standardised performance of the tube, as a table.",
+          "source": "RegenPRP-HA skin brochure (V2402), page 4",
+          "group": "PRP with HA"
+        },
+        {
+          "image": "regenlab-doc-ha-combo.webp",
+          "alt": "A page on RegenPRP combined with hyaluronic acid, with four pictures of the tube",
+          "title": "Why PRP is combined with HA",
+          "note": "Hyaluronic acid in the skin, and what it adds to platelet-rich plasma.",
+          "source": "RegenPRP-HA skin brochure (V2402), page 5",
+          "group": "PRP with HA"
+        }
+      ]
+    },
+    "tint": "#1d5a96",
+    "origin": "Switzerland",
+    "division": [
+      "medical",
+      "aesthetics"
+    ]
   },
   {
     "slug": "kysense",
@@ -123,6 +183,75 @@
     },
     "rangeHeading": "The 4 Kysense fillers",
     "rangeLead": "Each filler treats a different depth, from fine lines to lost volume.",
+    "face": {
+      "heading": "Kysense HA fillers.",
+      "muted": "Four strengths, fine lines to cheek volume.",
+      "lead": "CE-marked by BSI. The HA-Protect process keeps the hyaluronic acid chains long, for results that last up to 12 months.",
+      "alt": "A face with the areas each Kysense filler treats",
+      "zones": [
+        [
+          "forehead",
+          "Fine lines",
+          [
+            "kysense-precise"
+          ]
+        ],
+        [
+          "temples",
+          "Temples",
+          [
+            "kysense-volume",
+            "kysense-extreme"
+          ]
+        ],
+        [
+          "cheeks",
+          "Cheeks",
+          [
+            "kysense-volume",
+            "kysense-extreme"
+          ]
+        ],
+        [
+          "nasolabial",
+          "Deeper lines",
+          [
+            "kysense-define"
+          ]
+        ],
+        [
+          "lips",
+          "Lips",
+          [
+            "kysense-define",
+            "kysense-precise"
+          ]
+        ],
+        [
+          "corners",
+          "Corners of the mouth",
+          [
+            "kysense-precise"
+          ]
+        ],
+        [
+          "chin",
+          "Chin",
+          [
+            "kysense-volume",
+            "kysense-extreme"
+          ]
+        ],
+        [
+          "jaw",
+          "Jawline",
+          [
+            "kysense-volume",
+            "kysense-extreme"
+          ]
+        ]
+      ]
+    },
     "tech": {
       "heading": "The Kysense HA-Protect process.",
       "muted": "Protect, preserve and project.",
@@ -174,7 +303,10 @@
       "alt": "The Kysense molecule drawing in pale blue on deep blue",
       "mode": "cover"
     },
-    "tint": "#2b3a9a"
+    "tint": "#2b3a9a",
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "innovyal",
@@ -184,10 +316,10 @@
     "category": "Dermboosters",
     "logo": "logo-innovyal-520.png",
     "tile": {
-      "image": "innovyal-portrait.webp",
-      "alt": "A woman with clear, even skin touching her face, from the Innovyal campaign",
+      "image": "innovyal-models-four.webp",
+      "alt": "Four women with clear, glowing skin, smiling, from the Innovyal campaign",
       "mode": "photo",
-      "pos": "50% 28%",
+      "pos": "50% 38%",
       "title": "Innovyal dermboosters",
       "line": "Swiss technology. Saudi Arabia’s market leader in hyperpigmentation treatment.",
       "link": "See the dermboosters"
@@ -209,10 +341,10 @@
       ]
     ],
     "hero": {
-      "image": "innovyal-portrait.webp",
-      "alt": "A woman with clear, even skin touching her face, from the Innovyal campaign",
+      "image": "innovyal-models-shoulder.webp",
+      "alt": "Two women with glowing skin, one looking over her shoulder, from the Innovyal campaign",
       "mode": "photo",
-      "pos": "50% 25%"
+      "pos": "70% 26%"
     },
     "rangeHeading": "The 3 Innovyal products",
     "rangeLead": "Two dermboosters for the clinic and one cream for the patient at home.",
@@ -262,19 +394,363 @@
         ]
       ]
     },
-    "tint": "#009ca8"
+    "docs": {
+      "heading": "From the maker’s documents.",
+      "muted": "Open a page to read it at full size.",
+      "lead": "Pages from the Innovyal products sheet and the Regenerative Action brochure, as Louna Aesthetics prints them.",
+      "items": [
+        {
+          "image": "innovyal-doc-range.webp",
+          "alt": "A table of the Innovyal range: indications, ingredients, injection areas, protocol, depth, technique, benefits and packaging",
+          "title": "The range side by side",
+          "note": "Indications, ingredients, injection areas, protocol, depth and technique for each dermbooster.",
+          "source": "Innovyal products sheet, page 2",
+          "group": "The range"
+        },
+        {
+          "image": "innovyal-doc-cover.webp",
+          "alt": "The cover of the Innovyal products sheet: teal boxes, vials and a syringe laid flat",
+          "title": "Injectable dermboosters",
+          "note": "The range on the cover of the sheet, with the Boost & Shield technology named.",
+          "source": "Innovyal products sheet, page 1",
+          "group": "The range"
+        },
+        {
+          "image": "innovyal-doc-shield.webp",
+          "alt": "The Boost & Shield process in four steps: HA linearisation, PN integration, entanglement, stabilisation",
+          "title": "Boost & Shield in four steps",
+          "note": "HA linearisation, polynucleotide integration, entanglement, then stabilisation with niacinamide.",
+          "source": "Innovyal Regenerative Action brochure, pages 6 and 7",
+          "group": "Boost & Shield"
+        },
+        {
+          "image": "innovyal-doc-formula.webp",
+          "alt": "A drawing of the Regenerative Biopolymer Complex: polynucleotide and hyaluronic acid around a vial, with niacinamide",
+          "title": "The formula",
+          "note": "Polynucleotide and hyaluronic acid in one complex, with niacinamide.",
+          "source": "Innovyal Regenerative Action brochure, page 8",
+          "group": "Boost & Shield"
+        },
+        {
+          "image": "innovyal-doc-benefits.webp",
+          "alt": "A vial of Innovyal Regenerative Action in a ring of five actions",
+          "title": "Five actions around one vial",
+          "note": "Skin regeneration, collagen production, skin elasticity, skin hydration and cellular renewal.",
+          "source": "Innovyal Regenerative Action brochure, page 2",
+          "group": "Regenerative Action"
+        },
+        {
+          "image": "innovyal-doc-actions.webp",
+          "alt": "Three words with their icons: boost, regenerate, protect",
+          "title": "Boost, regenerate, protect",
+          "note": "Stimulates existing cells, accelerates fibroblast production, shields from free radical damage.",
+          "source": "Innovyal Regenerative Action brochure, page 4",
+          "group": "Regenerative Action"
+        }
+      ]
+    },
+    "tint": "#009ca8",
+    "origin": "Switzerland",
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "louna-fillers",
     "name": "LOUNA Fillers",
-    "page": false,
+    "maker": "Louna Aesthetics",
+    "page": true,
     "category": "HA fillers",
+    "logo": "logo-louna-520.png",
     "tile": {
-      "mode": "word",
+      "image": "louna-model-profile.webp",
+      "alt": "A woman in profile with clear, glowing skin, from the LOUNA Fillers campaign",
+      "mode": "photo",
+      "pos": "50% 30%",
       "title": "LOUNA Fillers",
       "line": "Swiss technology. The leading boosting volumizer in the Saudi market.",
-      "link": "Ask for details"
-    }
+      "link": "See the fillers"
+    },
+    "h1": "LOUNA Fillers, the boosting HA fillers",
+    "lead": "A range of 4 fillers that join cross-linked hyaluronic acid with niacinamide: volume from the first, biostimulation from the second. Supplied to clinics for trained medical professionals only.",
+    "heroFacts": [
+      [
+        "Range",
+        "4 fillers"
+      ],
+      [
+        "Made of",
+        "Cross-linked HA and niacinamide"
+      ],
+      [
+        "Technology",
+        "Boost & Fusion"
+      ]
+    ],
+    "hero": {
+      "image": "louna-model-clinic.webp",
+      "alt": "A woman in white holds a mirror while a practitioner checks her jawline, from the LOUNA Fillers campaign",
+      "mode": "photo",
+      "pos": "50% 18%"
+    },
+    "rangeHeading": "The 4 LOUNA fillers",
+    "rangeLead": "Each filler has its own depth and its own task: correct, volumize, restore, enhance.",
+    "face": {
+      "heading": "Where each filler goes.",
+      "muted": "Point at an area of the face.",
+      "lead": "The areas are the ones the maker marks for each filler on the LOUNA Fillers products sheet. Always follow the instructions for use in the box.",
+      "alt": "A face with the areas each LOUNA filler treats",
+      "zones": [
+        [
+          "undereye",
+          "Tear trough",
+          [
+            "louna-instant-refine"
+          ]
+        ],
+        [
+          "perioral",
+          "Peri-oral lines",
+          [
+            "louna-instant-refine"
+          ]
+        ],
+        [
+          "cheeks",
+          "Cheeks",
+          [
+            "louna-shape-volume",
+            "louna-maxi-lift"
+          ]
+        ],
+        [
+          "nasolabial",
+          "Nasolabial folds",
+          [
+            "louna-shape-volume"
+          ]
+        ],
+        [
+          "corners",
+          "Marionette folds",
+          [
+            "louna-shape-volume"
+          ]
+        ],
+        [
+          "lips",
+          "Lips",
+          [
+            "louna-glossy-lips"
+          ]
+        ],
+        [
+          "chin",
+          "Chin",
+          [
+            "louna-maxi-lift"
+          ]
+        ],
+        [
+          "jaw",
+          "Jawline",
+          [
+            "louna-maxi-lift"
+          ]
+        ]
+      ]
+    },
+    "tech": {
+      "heading": "Boost & Fusion technology.",
+      "muted": "The gel is stabilised twice.",
+      "lead": "Louna Aesthetics stabilises the gel in two stages to connect all the hyaluronic acid chains: first by crosslinking with low levels of BDDE, then with niacinamide, which stays in the network for a protective and biostimulating action.",
+      "alt": "The Boost & Fusion process in four steps: long hyaluronic acid chains are hydrated, crosslinked with low levels of BDDE, stabilised with niacinamide, then boosted and densified.",
+      "steps": [
+        [
+          "HA hydration",
+          "Long, heavy chains",
+          "ui:droplet"
+        ],
+        [
+          "1st stabilisation",
+          "Crosslinking, low BDDE",
+          "ui:link"
+        ],
+        [
+          "2nd stabilisation",
+          "HA with niacinamide",
+          "ui:shield"
+        ],
+        [
+          "Boosting",
+          "The network densified",
+          "ui:circle-check"
+        ]
+      ],
+      "facts": [
+        [
+          "Volumizing",
+          "Cross-linked hyaluronic acid"
+        ],
+        [
+          "Biostimulation",
+          "Niacinamide"
+        ],
+        [
+          "Crosslinking",
+          "Low levels of BDDE"
+        ],
+        [
+          "Sold to",
+          "Trained professionals only"
+        ]
+      ]
+    },
+    "specsImage": {
+      "image": "louna-syringes.webp",
+      "alt": "The four LOUNA Fillers syringes standing in a fan, each in the colour of its filler",
+      "mode": "contain",
+      "bg": "#ffffff"
+    },
+    "docs": {
+      "heading": "From the maker’s documents.",
+      "muted": "Open a page to read it at full size.",
+      "lead": "Pages from the LOUNA Fillers products sheet, leaflet and technology presentation, as Louna Aesthetics prints them.",
+      "items": [
+        {
+          "image": "louna-doc-range.webp",
+          "alt": "A table of the four LOUNA fillers: ingredients, injection areas, indications, depth, volumizing power, volume, needles and packaging",
+          "title": "The four fillers side by side",
+          "note": "Ingredients, injection areas, indications, depth, volumizing power, needles and packaging for each filler.",
+          "source": "LOUNA Fillers products sheet, page 2",
+          "group": "The range"
+        },
+        {
+          "image": "louna-doc-areas.webp",
+          "alt": "A woman’s face with dots in four colours marking where each LOUNA filler is injected",
+          "title": "Where the range is injected",
+          "note": "The injection areas of the four fillers on one face, each in its own colour.",
+          "source": "LOUNA Fillers leaflet, page 7",
+          "group": "The range"
+        },
+        {
+          "image": "louna-doc-duo.webp",
+          "alt": "The four LOUNA Fillers boxes beside the words volumizing and biostimulation",
+          "title": "Volumizing and biostimulation",
+          "note": "Cross-linked hyaluronic acid for immediate results, niacinamide for long-lasting effects.",
+          "source": "LOUNA Fillers leaflet, page 4",
+          "group": "The range"
+        },
+        {
+          "image": "louna-doc-cover.webp",
+          "alt": "The cover of the LOUNA Fillers products sheet: the four syringes in a circle",
+          "title": "The boosting filler",
+          "note": "The combination of cross-linked hyaluronic acid and niacinamide, on the cover of the sheet.",
+          "source": "LOUNA Fillers products sheet, page 1",
+          "group": "The range"
+        },
+        {
+          "image": "louna-doc-steps.webp",
+          "alt": "The Boost & Fusion manufacturing process in four numbered steps, each with a picture of the gel",
+          "title": "Boost & Fusion in four steps",
+          "note": "HA hydration, first stabilisation, second stabilisation, then boosting and densification.",
+          "source": "LOUNA Fillers leaflet, page 5",
+          "group": "The technology"
+        },
+        {
+          "image": "louna-doc-process.webp",
+          "alt": "A slide asking what the Boost & Fusion process is, with four pictures of the gel",
+          "title": "The process, step by step",
+          "note": "The same four steps on one slide, with the gel pictured at each.",
+          "source": "Boost and Fusion Technology presentation, slide 3",
+          "group": "The technology"
+        },
+        {
+          "image": "louna-doc-second-stabilisation.webp",
+          "alt": "A chemical drawing of a classic HA gel joined by niacinamide",
+          "title": "The second stabilisation",
+          "note": "Niacinamide is added to a classic HA gel: the maker’s drawing of the stabilised network.",
+          "source": "Boost and Fusion Technology presentation, slide 5",
+          "group": "The technology"
+        },
+        {
+          "image": "louna-doc-densification.webp",
+          "alt": "A chemical drawing of the HA network with niacinamide and free radicals kept away",
+          "title": "Boosting and densification",
+          "note": "Niacinamide tightens the HA chains and protects them against free radicals.",
+          "source": "Boost and Fusion Technology presentation, slide 6",
+          "group": "The technology"
+        },
+        {
+          "image": "louna-doc-why.webp",
+          "alt": "A slide with a drawing of the gel injected under a fold of skin",
+          "title": "Why Boost & Fusion",
+          "note": "Niacinamide for long-lasting effects, hyaluronic acid for immediate results.",
+          "source": "Boost and Fusion Technology presentation, slide 9",
+          "group": "The technology"
+        },
+        {
+          "image": "louna-doc-benefits.webp",
+          "alt": "Four coloured panels: biostimulation, antioxidant effect, antimicrobial peptides, rheological properties",
+          "title": "The four benefits on one slide",
+          "note": "Biostimulation, antioxidant effect, antimicrobial peptide stimulation and rheological properties.",
+          "source": "Boost and Fusion Technology presentation, slide 7",
+          "group": "Niacinamide"
+        },
+        {
+          "image": "louna-doc-niacinamide-1.webp",
+          "alt": "A leaflet page on niacinamide: the biostimulation effect and antimicrobial peptide stimulation",
+          "title": "Niacinamide, properties 1 and 2",
+          "note": "The biostimulation effect and the stimulation of antimicrobial peptides (AMPs).",
+          "source": "LOUNA Fillers leaflet, page 8",
+          "group": "Niacinamide"
+        },
+        {
+          "image": "louna-doc-niacinamide-2.webp",
+          "alt": "A leaflet page on niacinamide: the antioxidant effect and the rheological properties",
+          "title": "Niacinamide, properties 3 and 4",
+          "note": "The antioxidant effect and the rheological properties of the gel.",
+          "source": "LOUNA Fillers leaflet, page 9",
+          "group": "Niacinamide"
+        },
+        {
+          "image": "louna-doc-collagen.webp",
+          "alt": "A drawing of collagen in young skin and in aged skin, with niacinamide between them",
+          "title": "Collagen in young and aged skin",
+          "note": "Collagen synthesis and degradation in balance, then out of balance with age.",
+          "source": "LOUNA Fillers leaflet, page 10",
+          "group": "Niacinamide"
+        }
+      ]
+    },
+    "evidence": {
+      "heading": "What the maker reports.",
+      "muted": "Results from the laboratory.",
+      "note": "These are the maker’s own statements, from tests in the laboratory. The documents we hold contain no clinical study with patient numbers, so none is quoted here.",
+      "items": [
+        [
+          "In vitro, LOUNA Fillers significantly increased the collagen produced by human fibroblast cells after 96 hours of incubation (n = 4).",
+          "LOUNA Fillers leaflet, page 10. Graph adapted from Porcello et al., Gels 2024, 10 (6), 361"
+        ],
+        [
+          "Niacinamide stimulates fibroblasts to produce collagen and elastin while decreasing the production of collagen-degrading enzymes (MMPs).",
+          "LOUNA Fillers leaflet, page 10"
+        ],
+        [
+          "Hyaluronic acid and niacinamide protect each other: niacinamide protects HA against oxidative degradation, and HA enables a slow release of niacinamide.",
+          "Boost and Fusion Technology presentation, slide 7"
+        ],
+        [
+          "Pre-clinical tolerance tests found no evidence of cytotoxicity, skin irritation, delayed contact sensitisation, systemic toxicity, pyrogenicity or genotoxicity (ISO 10993-3, -5, -10 and -11; European Pharmacopoeia 2.6.8).",
+          "LOUNA Fillers product training, “Tolerance demonstrated in pre-clinical studies”"
+        ]
+      ]
+    },
+    "tint": "#49645b",
+    "origin": "Switzerland",
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "jbp",
@@ -284,12 +760,13 @@
     "category": "Skin care",
     "logo": "logo-jbp-520.png",
     "tile": {
-      "image": "jbp-ghc-set.webp",
-      "alt": "A pink GHC case of placenta extract vials, two vials in front",
-      "mode": "cut",
+      "image": "jbp-curacen-group.webp",
+      "alt": "A group of JBP Curacen Essence vials, one lying on its side",
+      "mode": "photo",
       "title": "JBP Curacen and GHC",
       "line": "Skin care made from Japanese placenta extract.",
-      "link": "See the JBP products"
+      "link": "See the JBP products",
+      "pos": "40% 50%"
     },
     "h1": "JBP placenta extract skin care",
     "lead": "Topical preparations made from human placental extract by Japan Bio Products, a specialist in placental preparations. Derma City supplies 2 JBP lines to clinics: Curacen Essence and GHC.",
@@ -308,9 +785,10 @@
       ]
     ],
     "hero": {
-      "image": "jbp-ampoules.webp",
-      "alt": "A burgundy case of amber JBP placenta extract vials",
-      "mode": "cut"
+      "image": "jbp-curacen-pair.webp",
+      "alt": "Two vials of Curacen Essence in front of their burgundy boxes",
+      "mode": "photo",
+      "pos": "42% 62%"
     },
     "rangeHeading": "The 2 JBP lines we supply",
     "tech": {
@@ -359,19 +837,226 @@
         ]
       ]
     },
-    "tint": "#f07818"
+    "docs": {
+      "heading": "From the maker’s documents.",
+      "muted": "Open a page to read it at full size.",
+      "lead": "Pages from a JBP leaflet on the placenta and on nanosomes, as JBP prints them.",
+      "items": [
+        {
+          "image": "jbp-doc-placenta.webp",
+          "alt": "A JBP leaflet page: the function of the placenta, its nutritional content, and the safety of JBP’s placenta solutions",
+          "title": "The function of the placenta",
+          "note": "What the placenta does, what it contains, and how JBP tests its extracts.",
+          "source": "JBP nanotechnology leaflet, page 1"
+        },
+        {
+          "image": "jbp-doc-nano.webp",
+          "alt": "A JBP leaflet page asking what nanotechnology is, with a drawing of a nanosome",
+          "title": "What nanosomes are",
+          "note": "JBP’s account of nanosomes and what they carry.",
+          "source": "JBP nanotechnology leaflet, page 2"
+        }
+      ]
+    },
+    "tint": "#f07818",
+    "origin": "Japan",
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "dysport",
     "name": "Dysport",
-    "page": false,
+    "maker": "Ipsen",
+    "page": true,
     "category": "Botulinum toxin",
     "tile": {
-      "mode": "word",
+      "image": "dysport-vial.webp",
+      "alt": "A vial of Dysport 500 units from Ipsen, with a white and green label",
+      "mode": "photo",
       "title": "Dysport botulinum toxin type A",
       "line": "Made in the UK. Fast acting and long lasting.",
-      "link": "Ask for details"
-    }
+      "link": "See Dysport"
+    },
+    "h1": "Dysport, abobotulinumtoxinA from Ipsen",
+    "lead": "Ipsen’s botulinum toxin type A, in a vial of 500 units. Derma City supplies it to clinics in Saudi Arabia. This page is for healthcare professionals.",
+    "heroFacts": [
+      [
+        "Maker",
+        "Ipsen"
+      ],
+      [
+        "Active substance",
+        "AbobotulinumtoxinA"
+      ],
+      [
+        "Vial",
+        "500 units"
+      ]
+    ],
+    "hero": {
+      "image": "dysport-vial.webp",
+      "alt": "A vial of Dysport 500 units from Ipsen, with a white and green label",
+      "mode": "photo"
+    },
+    "rangeHeading": "The Dysport vial we supply",
+    "tech": {
+      "heading": "From reconstitution to dose.",
+      "muted": "The figures Ipsen prints.",
+      "lead": "Each vial holds 500 units as a powder. Ipsen’s brochure reconstitutes it with 2.5 mL of preservative-free 0.9% sodium chloride, which gives 100 units in 0.5 mL. Each calibration of the syringe is then 2 units.",
+      "alt": "Dysport from vial to dose in four steps: a vial of 500 units, 2.5 mL of 0.9% sodium chloride, a final concentration of 100 units in 0.5 mL, and 2 units for each calibration of the syringe.",
+      "steps": [
+        [
+          "500 U vial",
+          "Powder for solution",
+          "ui:flask-conical"
+        ],
+        [
+          "0.9% sodium chloride",
+          "2.5 mL, preservative-free",
+          "ui:droplet"
+        ],
+        [
+          "Final concentration",
+          "100 U in 0.5 mL",
+          "ui:test-tube-diagonal"
+        ],
+        [
+          "1 calibration",
+          "0.01 mL = 2 U",
+          "ui:syringe"
+        ]
+      ],
+      "facts": [
+        [
+          "Vial",
+          "500 units"
+        ],
+        [
+          "Diluent",
+          "2.5 mL of 0.9% sodium chloride"
+        ],
+        [
+          "Final concentration",
+          "100 U in 0.5 mL"
+        ],
+        [
+          "Units",
+          "Specific to Dysport"
+        ]
+      ]
+    },
+    "docs": {
+      "heading": "From the maker’s documents.",
+      "muted": "Open a page to read it at full size.",
+      "lead": "Pages from Ipsen’s Dysport brochure, as Ipsen prints them. The brochure names the Dysport Summary of Product Characteristics as its source for indications and dosing.",
+      "items": [
+        {
+          "image": "dysport-doc-indications.webp",
+          "alt": "A brochure page naming three approved aesthetic indications of Dysport: glabellar lines, lateral canthal lines and axillary hyperhidrosis",
+          "title": "The approved aesthetic indications",
+          "note": "Glabellar lines, lateral canthal lines and axillary hyperhidrosis.",
+          "source": "Ipsen, Dysport brochure, page 8",
+          "group": "Indications and dosing"
+        },
+        {
+          "image": "dysport-doc-glabellar.webp",
+          "alt": "A brochure page on glabellar lines: a drawing of five injection points between the eyebrows, with the dose, direction and depth",
+          "title": "Glabellar lines",
+          "note": "50 U in total: 5 injection sites, 10 U a site.",
+          "source": "Ipsen, Dysport brochure, page 9",
+          "group": "Indications and dosing"
+        },
+        {
+          "image": "dysport-doc-canthal.webp",
+          "alt": "A brochure page on lateral canthal lines: a drawing of the injection points beside each eye, with the dose, direction and depth",
+          "title": "Lateral canthal lines",
+          "note": "60 U in total for both sides: 30 U a side, 10 U at most for each point.",
+          "source": "Ipsen, Dysport brochure, page 11",
+          "group": "Indications and dosing"
+        },
+        {
+          "image": "dysport-doc-axillary.webp",
+          "alt": "A brochure page on axillary hyperhidrosis: a drawing of a grid of injection sites in the axilla, with the dose, direction and depth",
+          "title": "Axillary hyperhidrosis",
+          "note": "200 U in total: 100 U for each axilla, at 10 intradermal sites.",
+          "source": "Ipsen, Dysport brochure, page 13",
+          "group": "Indications and dosing"
+        },
+        {
+          "image": "dysport-doc-reconstitution.webp",
+          "alt": "A brochure page with a Dysport 500 unit vial, a 2.5 mL ampoule of 0.9% sodium chloride, the final concentration and a syringe with its scale in units",
+          "title": "From reconstitution to dose",
+          "note": "A 500 U vial with 2.5 mL of 0.9% sodium chloride gives 100 U in 0.5 mL.",
+          "source": "Ipsen, Dysport brochure, page 16",
+          "group": "Indications and dosing"
+        },
+        {
+          "image": "dysport-doc-results.webp",
+          "alt": "A brochure page with four rings: 97% at month 1, 70% at month 3, 59% at month 4 and 17% at month 6",
+          "title": "How long the results last",
+          "note": "The proportion of patients with at least a 1-grade improvement, from month 1 to month 6.",
+          "source": "Ipsen, Dysport brochure, page 28",
+          "group": "Results and safety"
+        },
+        {
+          "image": "dysport-doc-safety.webp",
+          "alt": "A brochure page with three statements on the safety profile of Dysport, each with its reference numbers",
+          "title": "The safety profile",
+          "note": "Three statements on adverse events, each with its references.",
+          "source": "Ipsen, Dysport brochure, page 44",
+          "group": "Results and safety"
+        },
+        {
+          "image": "dysport-doc-rights.webp",
+          "alt": "A brochure page with a drawing of the 5 rights: dose, volume, depth, placement and technique",
+          "title": "The 5 rights",
+          "note": "Dose, volume, depth, placement and technique.",
+          "source": "Ipsen, Dysport brochure, page 46",
+          "group": "Results and safety"
+        }
+      ]
+    },
+    "evidence": {
+      "heading": "What the maker reports.",
+      "muted": "Each statement with its reference.",
+      "note": "These are Ipsen’s statements, with the references Ipsen prints for them. The brochure’s comparisons with other botulinum toxins are not repeated here. For the full prescribing information, read the Dysport Summary of Product Characteristics.",
+      "items": [
+        [
+          "Visible onset of effect may occur as early as day 1.",
+          "Nestor M et al. Aesthet Surg J. 2017;37(suppl_1):S20-31. Kassir A et al. Dermatol Ther (Heidelb). 2013;3(2):179-89. Cited in: Ipsen, Dysport brochure, page 19"
+        ],
+        [
+          "Results last for up to 6 months. The duration of action may vary from patient to patient.",
+          "Punga AR et al. Dermatol Surg. 2016;42(8):967-76. Cited in: Ipsen, Dysport brochure, page 28"
+        ],
+        [
+          "The proportion of patients with at least a 1-grade improvement in wrinkle severity at maximum frown (live assessment) was 97% at month 1, 70% at month 3, 59% at month 4 and 17% at month 6.",
+          "Adapted by Ipsen from Punga AR et al. Dermatol Surg. 2016;42(8):967-76. Ipsen, Dysport brochure, page 28"
+        ],
+        [
+          "Most treatment-related adverse events were mild-to-moderate and reversible.",
+          "Schlessinger J et al. Dermatol Surg. 2014;40(2):176-83. Cohen JL, for the Reloxin Investigational Group. Aesthet Surg J. 2009;29(6 Suppl):S43-9. Joseph J et al. J Drugs Dermatol. 2021;20(9):980-7. Cited in: Ipsen, Dysport brochure, page 44"
+        ],
+        [
+          "There was no evidence of cumulative safety problems after multiple treatment sessions.",
+          "Schlessinger J et al. Dermatol Surg. 2014;40(2):176-83. Cohen JL, for the Reloxin Investigational Group. Aesthet Surg J. 2009;29(6 Suppl):S43-9. Cited in: Ipsen, Dysport brochure, page 44"
+        ],
+        [
+          "Minimisation of adverse events is directly related to improvement in injection technique.",
+          "Cohen JL, for the Reloxin Investigational Group. Aesthet Surg J. 2009;29(6 Suppl):S43-9. Cited in: Ipsen, Dysport brochure, page 44"
+        ],
+        [
+          "The units of botulinum toxin type A are specific to the preparation and are not interchangeable with other preparations of botulinum toxin.",
+          "Dysport Summary of Product Characteristics. Cited in: Ipsen, Dysport brochure, page 38"
+        ]
+      ]
+    },
+    "tint": "#2f7d46",
+    "origin": "United Kingdom",
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "cimel",
@@ -386,7 +1071,10 @@
       "title": "Cimel chemical peels",
       "line": "A peel used by medical professionals worldwide.",
       "link": "Ask for prices"
-    }
+    },
+    "division": [
+      "aesthetics"
+    ]
   },
   {
     "slug": "meditopic",
@@ -402,6 +1090,9 @@
       "title": "Meditopic marine skin care",
       "line": "Skin care built on marine biotechnology.",
       "link": "Ask for prices"
-    }
+    },
+    "division": [
+      "aesthetics"
+    ]
   }
 ]

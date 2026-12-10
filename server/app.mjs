@@ -18,16 +18,16 @@ import { inboxPage, inboxNote, toCsv } from './inbox.mjs';
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.ico': 'image/x-icon',
+  '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.ico': 'image/x-icon', '.glb': 'model/gltf-binary',
   '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.woff2': 'font/woff2', '.woff': 'font/woff',
 };
 
 // What may be fetched. Anything that matches none of these does not exist as far as a visitor can tell.
-const PAGE = /^\/(?:(?:brands|products|news)\/)?[a-z0-9][a-z0-9-]*\.html$/;
-const ASSET = /^\/assets\/(?:[A-Za-z0-9_-][A-Za-z0-9_.-]*\/)*[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:css|js|json|svg|png|jpe?g|webp|avif|gif|ico|woff2?)$/;
+const PAGE = /^\/(?:ar\/)?(?:(?:brands|products|news)\/)?[a-z0-9][a-z0-9-]*\.html$/;      // the Arabic pages live under /ar/
+const ASSET = /^\/assets\/(?:[A-Za-z0-9_-][A-Za-z0-9_.-]*\/)*[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:css|js|json|svg|png|jpe?g|webp|avif|gif|ico|woff2?|glb)$/;
 const ROOT_FILES = new Set(['/sitemap.xml', '/robots.txt', '/favicon.png', '/apple-touch-icon.png', '/share.jpg']);
 
-const PAGE_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self' mailto:";
+const PAGE_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self' mailto:";
 const INBOX_CSP = "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'";
 
 const BODY_LIMIT = 24 * 1024;          // a form is a few hundred bytes; 24 KB is generous
@@ -250,7 +250,8 @@ export async function createApp({ root, dev = false, env = process.env }) {
     if (p === '/inbox' || p.startsWith('/inbox/')) return inboxRoute(req, res, url, p);
     if (req.method !== 'GET' && req.method !== 'HEAD') return text(res, 405, 'Method not allowed', { Allow: 'GET, HEAD' });
 
-    const rel = p === '/' ? '/index.html' : p === '/favicon.ico' ? '/favicon.png' : p;
+    if (p === '/ar') { res.writeHead(301, { Location: '/ar/', 'Cache-Control': dev ? 'no-store' : 'public, max-age=3600' }); return res.end(); }
+    const rel = p === '/' ? '/index.html' : p === '/ar/' ? '/ar/index.html' : p === '/favicon.ico' ? '/favicon.png' : p;
     const found = await publicFile(rel);
     if (found) return sendFile(req, res, found);
 

@@ -75,6 +75,53 @@
       ]
     ]
   },
+  "use": {
+    "heading": "Regenerative Action in the clinic",
+    "rows": [
+      [
+        "Indications",
+        "Fine lines and early signs of aging, scars and damaged skin, skin regeneration"
+      ],
+      [
+        "Injection areas",
+        "Full face, décolleté"
+      ],
+      [
+        "Depth",
+        "Mid-dermis"
+      ],
+      [
+        "Technique",
+        "Bolus"
+      ],
+      [
+        "Needle",
+        "30G × 13 mm, or 32G to 34G × 4 mm"
+      ],
+      [
+        "Amount per point",
+        "0.03 to 0.1 mL"
+      ],
+      [
+        "Points per side",
+        "20 to 50"
+      ],
+      [
+        "Full face",
+        "3 mL"
+      ],
+      [
+        "Protocol",
+        "2 to 3 sessions every 3 to 4 weeks, then 1 session every 4 months"
+      ]
+    ],
+    "image": {
+      "image": "innovyal-models-shoulder.webp",
+      "alt": "Two women with glowing skin, one looking over her shoulder, from the Innovyal campaign",
+      "pos": "70% 22%"
+    },
+    "source": "Source: the maker’s Innovyal products sheet. Always follow the instructions for use in the box."
+  },
   "specs": [
     [
       "Actives",
@@ -106,9 +153,16 @@
     ]
   ],
   "specsImage": {
-    "image": "innovyal-portrait-duo.webp",
-    "alt": "Two women with clear, even skin, from the Innovyal campaign",
-    "mode": "cover",
-    "pos": "40% 30%"
-  }
+    "image": "innovyal-regenerative-box.webp",
+    "alt": "The Innovyal Regenerative Action box: 3 vials of 3 ml, for professional use",
+    "mode": "contain"
+  },
+  "docs": [
+    "innovyal-doc-range.webp",
+    "innovyal-doc-shield.webp",
+    "innovyal-doc-formula.webp",
+    "innovyal-doc-benefits.webp",
+    "innovyal-doc-actions.webp",
+    "innovyal-doc-cover.webp"
+  ]
 }

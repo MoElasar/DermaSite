@@ -2,6 +2,30 @@
   "name": "Derma City",
   "url": "https://dermacity.net",
   "tagline": "Aesthetic medical products for Saudi clinics since 2021.",
+  "identity": "Official medical supplier",
+  "opening": {
+    "label": "Premium quality, packed with science",
+    "pictures": [
+      {
+        "brand": "louna-fillers",
+        "image": "louna-model-clinic.webp",
+        "alt": "A woman in white holds a mirror while a practitioner checks her jawline, from the LOUNA Fillers campaign",
+        "pos": "50% 16%"
+      },
+      {
+        "brand": "regenlab",
+        "image": "regenlab-bct-ha-tubes.webp",
+        "alt": "Two RegenLab Cellular Matrix tubes held up in a gloved hand",
+        "cut": true
+      },
+      {
+        "brand": "innovyal",
+        "image": "innovyal-lightening-vials.webp",
+        "alt": "Three vials of Innovyal Lightening Action dermbooster",
+        "cut": true
+      }
+    ]
+  },
   "email": "info@dermacity.net",
   "phone": "+966 11 247 5170",
   "phoneHref": "+966112475170",
@@ -18,8 +42,43 @@
   "ambition": "To become the leading aesthetic medical distributor in the region.",
   "whoWeAre": "We are more than a company. We are a vision-driven movement shaping the future of aesthetic medicine in Saudi Arabia.",
   "whatWeDo": "We are the house of unique, high-quality and innovative aesthetic brands.",
+  "divisions": [
+    {
+      "slug": "medical",
+      "name": "Medical",
+      "sub": "PRP and cell therapy kits",
+      "lead": "RegenLab medical devices prepare platelet-rich plasma from the patient’s own blood at the point of care. Our reps train your team on every kit.",
+      "tint": "#1d5a96",
+      "hero": {
+        "image": "regenlab-bct-ha-tubes.webp",
+        "alt": "Two RegenLab Cellular Matrix tubes held up in a gloved hand",
+        "mode": "cut"
+      }
+    },
+    {
+      "slug": "aesthetics",
+      "name": "Aesthetics",
+      "sub": "Fillers, dermboosters and skin care",
+      "lead": "Injectables, PRP kits and skin care from one Riyadh supplier. Our reps train your team on every product.",
+      "tint": "#009ca8",
+      "brandsHeading": "brands of injectables, PRP kits and skin care",
+      "hero": {
+        "image": "innovyal-models-shoulder.webp",
+        "alt": "Two women with glowing skin, one looking over her shoulder, from the Innovyal campaign",
+        "mode": "photo",
+        "pos": "70% 26%"
+      }
+    }
+  ],
   "ceo": "Ahmad Badran",
   "founder": "Ahmad Badran",
+  "people": [
+    {
+      "name": "Ahmad Badran",
+      "title": "Founder and CEO",
+      "photo": ""
+    }
+  ],
   "founded": 2021,
   "clients": [
     "Dr. Sulaiman Al Habib",
@@ -37,37 +96,98 @@
     "Bright",
     "Masters Clinics"
   ],
-  "milestones": [
-    [
-      "RegenLab",
-      "Swiss PRP kits",
-      "ui:droplet"
-    ],
-    [
-      "JBP",
-      "Curacen and GHC",
-      "ui:flask-conical"
-    ],
-    [
-      "Kysense",
-      "HA fillers",
-      "ui:syringe"
-    ],
-    [
-      "Innovyal",
-      "Dermboosters",
-      "ui:sparkles"
-    ],
-    [
-      "400+ clients",
-      "Across Saudi Arabia",
-      "ui:users"
-    ],
-    [
-      "Innovyal Regenerative",
-      "Added to the range",
-      "ui:plus"
-    ]
+  "history": [
+    {
+      "date": "2021",
+      "title": "Derma City begins",
+      "text": "We start supplying Saudi clinics from Riyadh.",
+      "image": "logo-dermacity.png",
+      "alt": "The Derma City logo",
+      "mode": "logo"
+    },
+    {
+      "title": "RegenLab",
+      "text": "Swiss PRP kits",
+      "image": "regenlab-tubes.webp",
+      "alt": "Two RegenLab blood collection tubes with blue caps, held in a gloved hand",
+      "mode": "cut",
+      "href": "brands/regenlab.html"
+    },
+    {
+      "title": "JBP",
+      "text": "Curacen and GHC",
+      "image": "jbp-curacen-pair.webp",
+      "alt": "Two vials of Curacen Essence in front of their burgundy boxes",
+      "mode": "photo",
+      "href": "brands/jbp.html"
+    },
+    {
+      "title": "Kysense",
+      "text": "HA fillers",
+      "image": "kysense-volume.webp",
+      "alt": "Kysense Volume filler box, royal blue",
+      "mode": "photo",
+      "href": "brands/kysense.html"
+    },
+    {
+      "title": "Innovyal",
+      "text": "Dermboosters",
+      "image": "innovyal-lightening-vials.webp",
+      "alt": "Three vials of Innovyal Lightening Action dermbooster",
+      "mode": "cut",
+      "href": "brands/innovyal.html"
+    },
+    {
+      "title": "400+ clients",
+      "text": "Clinics and hospitals across Saudi Arabia",
+      "figure": "400+"
+    },
+    {
+      "date": "2024-01",
+      "title": "Innovyal Regenerative Action",
+      "text": "Added to the range",
+      "image": "innovyal-regenerative-vials.webp",
+      "alt": "Three vials of Innovyal Regenerative Action dermbooster",
+      "mode": "cut",
+      "href": "news/2024-01-innovyal-regenerative-action.html"
+    },
+    {
+      "date": "2026-12",
+      "title": "A new website",
+      "text": "A page for every product",
+      "image": "news-website.webp",
+      "alt": "The Derma City website, with RegenLab tubes, Innovyal vials and Curacen in a row",
+      "mode": "photo",
+      "href": "news/2026-12-new-website.html"
+    }
+  ],
+  "standards": [
+    {
+      "mark": "ISO 13485",
+      "ring": "RegenLab · Production",
+      "brand": "regenlab",
+      "text": "RegenLab production is ISO 13485 certified."
+    },
+    {
+      "mark": "CE",
+      "sub": "Class IIb and III",
+      "ring": "RegenLab · Medical devices",
+      "brand": "regenlab",
+      "text": "RegenLab kits are CE-marked medical devices, Class IIb and III."
+    },
+    {
+      "mark": "CE 2797",
+      "sub": "by BSI",
+      "ring": "Kysense · HA fillers",
+      "brand": "kysense",
+      "text": "Kysense fillers are CE marked by BSI (2797)."
+    },
+    {
+      "mark": "GMP",
+      "ring": "JBP · Production",
+      "brand": "jbp",
+      "text": "JBP makes its placenta extract under GMP production."
+    }
   ],
   "store": {
     "url": ""

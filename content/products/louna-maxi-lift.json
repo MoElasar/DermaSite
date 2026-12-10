@@ -1,0 +1,119 @@
+{
+  "slug": "louna-maxi-lift",
+  "brand": "louna-fillers",
+  "order": 3,
+  "name": "LOUNA Fillers Maxi Lift",
+  "kind": "HA filler for lost volume",
+  "category": "HA fillers",
+  "short": "Maxi Lift",
+  "tag": "Restore",
+  "h1": "LOUNA Fillers Maxi Lift HA filler",
+  "summary": "Restores lost facial volume: cheeks, cheekbones, chin and jawline.",
+  "lead": "A hyaluronic acid filler with niacinamide, injected into the subcutaneous fat or the supraperiosteal zone to restore lost facial volume in the cheeks, cheekbones, chin and jawline. 1 of 4 fillers in the LOUNA range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Lost volume, jawline"
+    ],
+    [
+      "Boosting Complex",
+      "27.5 mg/mL"
+    ],
+    [
+      "Injected into",
+      "Subcutaneous fat or the supraperiosteal zone"
+    ]
+  ],
+  "hero": {
+    "image": "louna-box-maxi-lift.webp",
+    "alt": "LOUNA Fillers Maxi Lift box, white with a dark green end",
+    "mode": "cut"
+  },
+  "science": "louna-fillers",
+  "use": {
+    "heading": "Maxi Lift in the clinic",
+    "rows": [
+      [
+        "Task",
+        "Restore"
+      ],
+      [
+        "Indications",
+        "Facial volume loss, cheeks and cheekbones, chin and jaw lines"
+      ],
+      [
+        "Injected into",
+        "Subcutaneous fat or the supraperiosteal zone"
+      ],
+      [
+        "Volumizing power",
+        [
+          4,
+          4
+        ]
+      ],
+      [
+        "Needles in the box",
+        "2 × 27G ½"
+      ],
+      [
+        "Syringe",
+        "1 mL"
+      ]
+    ],
+    "image": {
+      "image": "louna-areas-maxi-lift.webp",
+      "alt": "A woman’s face with dark green dots on the cheekbone and along the jaw, the injection areas of Maxi Lift"
+    },
+    "caption": "The injection areas, as the maker marks them.",
+    "source": "Source: the maker’s LOUNA Fillers products sheet. Always follow the instructions for use in the box."
+  },
+  "specs": [
+    [
+      "Indications",
+      "Facial volume loss, cheeks and cheekbones, chin and jaw lines"
+    ],
+    [
+      "Composition",
+      "Boosting Complex (hyaluronic acid and niacinamide) 27.5 mg/mL, with lidocaine"
+    ],
+    [
+      "Presentation",
+      "Injectable sterile gel in a prefilled syringe"
+    ],
+    [
+      "Syringe",
+      "1 mL"
+    ],
+    [
+      "Pack",
+      "2 syringes, each in its own blister"
+    ],
+    [
+      "Needles",
+      "2 × 27G ½"
+    ],
+    [
+      "Technology",
+      "Boost & Fusion"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "louna-fillers",
+  "docs": [
+    "louna-doc-range.webp",
+    "louna-doc-areas.webp",
+    "louna-doc-steps.webp",
+    "louna-doc-why.webp",
+    "louna-doc-benefits.webp",
+    "louna-doc-collagen.webp"
+  ],
+  "evidence": "louna-fillers"
+}

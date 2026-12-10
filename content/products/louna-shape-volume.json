@@ -1,0 +1,119 @@
+{
+  "slug": "louna-shape-volume",
+  "brand": "louna-fillers",
+  "order": 2,
+  "name": "LOUNA Fillers Shape & Volume",
+  "kind": "HA filler for cheeks and folds",
+  "category": "HA fillers",
+  "short": "Shape & Volume",
+  "tag": "Volumize",
+  "h1": "LOUNA Fillers Shape & Volume HA filler",
+  "summary": "Augments the cheeks and fills deep nasolabial and marionette folds.",
+  "lead": "A hyaluronic acid filler with niacinamide, injected into the deep dermis or just under it to augment the cheeks and fill deep nasolabial and marionette folds. 1 of 4 fillers in the LOUNA range.",
+  "heroFacts": [
+    [
+      "Treats",
+      "Cheeks, deep folds"
+    ],
+    [
+      "Boosting Complex",
+      "25 mg/mL"
+    ],
+    [
+      "Injected into",
+      "Deep dermis or sub-dermal"
+    ]
+  ],
+  "hero": {
+    "image": "louna-box-shape-volume.webp",
+    "alt": "LOUNA Fillers Shape & Volume box, white with a green end",
+    "mode": "cut"
+  },
+  "science": "louna-fillers",
+  "use": {
+    "heading": "Shape & Volume in the clinic",
+    "rows": [
+      [
+        "Task",
+        "Volumize"
+      ],
+      [
+        "Indications",
+        "Cheeks augmentation, deep nasolabial folds, marionette folds"
+      ],
+      [
+        "Injected into",
+        "Deep dermis or sub-dermal"
+      ],
+      [
+        "Volumizing power",
+        [
+          3.5,
+          4
+        ]
+      ],
+      [
+        "Needles in the box",
+        "1 × 27G ½ and 1 × 30G ½"
+      ],
+      [
+        "Syringe",
+        "1 mL"
+      ]
+    ],
+    "image": {
+      "image": "louna-areas-shape-volume.webp",
+      "alt": "A smiling woman’s face with green dots on the cheek, the nasolabial fold and beside the mouth, the injection areas of Shape & Volume"
+    },
+    "caption": "The injection areas, as the maker marks them.",
+    "source": "Source: the maker’s LOUNA Fillers products sheet. Always follow the instructions for use in the box."
+  },
+  "specs": [
+    [
+      "Indications",
+      "Cheeks augmentation, deep nasolabial folds, marionette folds"
+    ],
+    [
+      "Composition",
+      "Boosting Complex (hyaluronic acid and niacinamide) 25 mg/mL, with lidocaine"
+    ],
+    [
+      "Presentation",
+      "Injectable sterile gel in a prefilled syringe"
+    ],
+    [
+      "Syringe",
+      "1 mL"
+    ],
+    [
+      "Pack",
+      "2 syringes, each in its own blister"
+    ],
+    [
+      "Needles",
+      "1 × 27G ½ and 1 × 30G ½"
+    ],
+    [
+      "Technology",
+      "Boost & Fusion"
+    ],
+    [
+      "Maker",
+      "Louna Aesthetics"
+    ],
+    [
+      "Sold to",
+      "Trained medical professionals"
+    ]
+  ],
+  "specsImage": "louna-fillers",
+  "docs": [
+    "louna-doc-range.webp",
+    "louna-doc-areas.webp",
+    "louna-doc-steps.webp",
+    "louna-doc-why.webp",
+    "louna-doc-benefits.webp",
+    "louna-doc-collagen.webp"
+  ],
+  "evidence": "louna-fillers"
+}

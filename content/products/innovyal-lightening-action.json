@@ -75,6 +75,53 @@
       ]
     ]
   },
+  "use": {
+    "heading": "Lightening Action in the clinic",
+    "rows": [
+      [
+        "Indications",
+        "Hyperpigmentation, skin brightening, skin hydration"
+      ],
+      [
+        "Injection areas",
+        "Peri-orbital area, full face skin"
+      ],
+      [
+        "Depth",
+        "Superficial dermis"
+      ],
+      [
+        "Technique",
+        "Micro-papula"
+      ],
+      [
+        "Needle",
+        "32G to 34G × 4 mm"
+      ],
+      [
+        "Amount per point",
+        "0.01 to 0.03 mL"
+      ],
+      [
+        "Points per side",
+        "100 to 150"
+      ],
+      [
+        "Full face",
+        "3 mL"
+      ],
+      [
+        "Protocol",
+        "2 to 3 sessions every 2 weeks, then 1 session every 4 months"
+      ]
+    ],
+    "image": {
+      "image": "innovyal-model-close.webp",
+      "alt": "A close portrait of a woman with clear skin, from the Innovyal campaign",
+      "pos": "40% 24%"
+    },
+    "source": "Source: the maker’s Innovyal products sheet. Always follow the instructions for use in the box."
+  },
   "specs": [
     [
       "Actives",
@@ -106,9 +153,13 @@
     ]
   ],
   "specsImage": {
-    "image": "innovyal-pack.webp",
-    "alt": "Innovyal Lightening Action and Regenerative Action boxes with a vial, laid flat",
-    "mode": "cover",
-    "pos": "50% 40%"
-  }
+    "image": "innovyal-lightening-box.webp",
+    "alt": "The Innovyal Lightening Action box: 3 vials of 3 ml, for professional use",
+    "mode": "contain"
+  },
+  "docs": [
+    "innovyal-doc-range.webp",
+    "innovyal-doc-shield.webp",
+    "innovyal-doc-cover.webp"
+  ]
 }
